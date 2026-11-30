@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:29:19.542918+00:00",
+  "generated_at": "2026-11-30T16:05:01.784312+00:00",
   "count_iris": 2695,
   "scorable": 2589,
   "unscorable": 106,
@@ -12,6 +12,6 @@
   "directory_candidates_geolocated": 1543,
   "directory_age": "2026-11-27T16:36:12.522199+00:00",
   "osm_date": "2026-11-24T14:51:30.861572+00:00",
-  "insee_date": "2026-11-23T15:16:27.878202+00:00",
+  "insee_date": "2026-11-30T16:04:32.097819+00:00",
   "caveat": "Area-weighted estimated populations, only place representative points, multi-source directories not field-verified, possible duplicated and closed premises; score is heuristic."
 }
