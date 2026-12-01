@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T16:36:12.522199+00:00",
+  "generated_at": "2026-12-01T22:48:02.581162+00:00",
   "source_counts": {
-    "osm": 929,
+    "osm": 930,
     "ouvert": 1160,
     "baug": 755
   },
@@ -31,7 +31,7 @@
       "unlocated": 68
     },
     "94": {
-      "osm": 121,
+      "osm": 122,
       "ouvert": 182,
       "baug": 204,
       "distinct_candidates": 316,
@@ -40,17 +40,17 @@
     }
   },
   "match_stats": {
-    "ouvert_linked": 709,
-    "ouvert_new_geo": 451,
+    "ouvert_linked": 710,
+    "ouvert_new_geo": 450,
     "baug_linked": 477,
     "baug_new_unlocated": 179,
     "baug_new_geo": 99
   },
   "composition": {
     "osm": 297,
-    "osm+ouvert": 415,
+    "osm+ouvert": 416,
     "baug+osm+ouvert": 217,
-    "ouvert": 227,
+    "ouvert": 226,
     "baug+ouvert": 224,
     "baug": 278
   },
@@ -74,7 +74,7 @@
     "osm": {
       "93": 121,
       "75": 526,
-      "94": 121,
+      "94": 122,
       "92": 161
     },
     "ouvert": {
