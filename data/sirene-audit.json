@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-19T13:35:35.188494+00:00",
+  "generated_at": "2026-12-04T05:25:01.426178+00:00",
   "source": "https://recherche-entreprises.api.gouv.fr/search",
-  "registered_candidates": 2372,
-  "distinct_osm_proximity_matches": 744,
-  "proximity_pairs": 898,
+  "registered_candidates": 2362,
+  "distinct_osm_proximity_matches": 741,
+  "proximity_pairs": 894,
   "counts_by_department": {
-    "92": 418,
-    "75": 1186,
-    "93": 417,
-    "94": 351
+    "92": 415,
+    "75": 1183,
+    "93": 415,
+    "94": 349
   },
   "errors": {},
   "limit": "Proximité ≠ même établissement, pas de confirmation de laverie automatique."
