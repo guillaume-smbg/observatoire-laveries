@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T16:06:14.132742+00:00",
-  "total": 1658,
+  "generated_at": "2026-12-08T15:31:31.419920+00:00",
+  "total": 1656,
   "counts_by_priority": {
-    "A — à vérifier en priorité": 371,
-    "B — à vérifier": 655,
-    "C — contrôle standard": 632
+    "A — à vérifier en priorité": 414,
+    "B — à vérifier": 611,
+    "C — contrôle standard": 631
   },
-  "directory_generated_at": "2026-12-04T14:45:05.147457+00:00",
-  "opportunities_generated_at": "2026-12-07T16:06:13.829902+00:00",
+  "directory_generated_at": "2026-12-08T15:30:59.064106+00:00",
+  "opportunities_generated_at": "2026-12-08T15:31:31.120777+00:00",
   "ban_generated_at": "2026-12-04T16:25:31.244251+00:00",
   "method": "Manual review workload score: single-source, dubious type, ambiguous match, uncertain coordinates, and proximity to exploratory top 50.",
   "limitation": "Every lead is unverified, no Google Places data is downloaded. Priority is NOT a business-activity assessment."

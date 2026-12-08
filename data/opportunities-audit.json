@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:06:13.829902+00:00",
+  "generated_at": "2026-12-08T15:31:31.120777+00:00",
   "count_iris": 2686,
   "scorable": 2578,
   "unscorable": 108,
@@ -8,10 +8,10 @@
   "score_max": 74.7,
   "max_osm_points_500m": 20,
   "max_directory_candidates_500m": 28,
-  "directory_candidates_total": 1658,
-  "directory_candidates_geolocated": 1543,
-  "directory_age": "2026-12-04T14:45:05.147457+00:00",
-  "osm_date": "2026-12-01T22:45:05.369693+00:00",
+  "directory_candidates_total": 1656,
+  "directory_candidates_geolocated": 1474,
+  "directory_age": "2026-12-08T15:30:59.064106+00:00",
+  "osm_date": "2026-12-08T15:28:19.176149+00:00",
   "insee_date": "2026-12-07T16:05:46.122865+00:00",
   "caveat": "Area-weighted estimated populations, only place representative points, multi-source directories not field-verified, possible duplicated and closed premises; score is heuristic."
 }
