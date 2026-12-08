@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-04T14:45:05.147457+00:00",
+  "generated_at": "2026-12-08T15:30:59.064106+00:00",
   "source_counts": {
     "osm": 930,
-    "ouvert": 1160,
+    "ouvert": 1158,
     "baug": 755
   },
   "coverage": {
     "75": {
       "osm": 526,
-      "ouvert": 527,
+      "ouvert": 525,
       "baug": 100,
-      "distinct_candidates": 696,
-      "geolocated": 687,
+      "distinct_candidates": 695,
+      "geolocated": 686,
       "unlocated": 9
     },
     "92": {
       "osm": 161,
       "ouvert": 158,
       "baug": 180,
-      "distinct_candidates": 288,
-      "geolocated": 246,
+      "distinct_candidates": 287,
+      "geolocated": 245,
       "unlocated": 42
     },
     "93": {
-      "osm": 121,
+      "osm": 120,
       "ouvert": 216,
       "baug": 235,
-      "distinct_candidates": 358,
-      "geolocated": 290,
+      "distinct_candidates": 357,
+      "geolocated": 289,
       "unlocated": 68
     },
     "94": {
-      "osm": 122,
+      "osm": 123,
       "ouvert": 182,
       "baug": 204,
-      "distinct_candidates": 316,
-      "geolocated": 253,
+      "distinct_candidates": 317,
+      "geolocated": 254,
       "unlocated": 63
     }
   },
   "match_stats": {
-    "ouvert_linked": 710,
-    "ouvert_new_geo": 450,
-    "baug_linked": 477,
+    "ouvert_linked": 709,
+    "ouvert_new_geo": 449,
+    "baug_linked": 478,
     "baug_new_unlocated": 182,
-    "baug_new_geo": 96
+    "baug_new_geo": 95
   },
   "composition": {
-    "osm": 297,
-    "osm+ouvert": 416,
-    "baug+osm+ouvert": 217,
-    "ouvert": 226,
+    "osm": 298,
+    "osm+ouvert": 414,
+    "baug+osm+ouvert": 218,
+    "ouvert": 225,
     "baug+ouvert": 224,
-    "baug": 278
+    "baug": 277
   },
-  "total_candidates": 1658,
-  "located_candidates": 1476,
+  "total_candidates": 1656,
+  "located_candidates": 1474,
   "annuaire_claimed_by_department": {
     "baug": {
       "75": 578,
@@ -64,7 +64,7 @@
       "94": 226
     },
     "ouvert": {
-      "75": 563,
+      "75": 561,
       "92": 170,
       "93": 223,
       "94": 204
@@ -72,13 +72,13 @@
   },
   "source_entries_by_department": {
     "osm": {
-      "93": 121,
+      "93": 120,
       "75": 526,
-      "94": 122,
+      "94": 123,
       "92": 161
     },
     "ouvert": {
-      "75": 563,
+      "75": 561,
       "92": 170,
       "93": 223,
       "94": 204
