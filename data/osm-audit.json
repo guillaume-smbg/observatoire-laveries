@@ -1,15 +1,17 @@
 {
-  "generated_at": "2026-12-01T22:45:05.369133+00:00",
+  "generated_at": "2026-12-08T15:28:19.175508+00:00",
   "source_url": "https://download.geofabrik.de/europe/france/ile-de-france-latest.osm.pbf",
   "method": "Fresh full Île-de-France Geofabrik PBF extraction (no old items reused)",
-  "previous_snapshot_count": 929,
+  "previous_snapshot_count": 930,
   "current_snapshot_count": 930,
   "added_count": 1,
-  "removed_count": 0,
+  "removed_count": 1,
   "new_ids": [
-    "node/14431354892"
+    "node/14460047966"
   ],
-  "removed_ids": [],
+  "removed_ids": [
+    "node/13393086016"
+  ],
   "possible_duplicate_pairs": 2,
   "possible_duplicate_examples": [
     [
@@ -22,9 +24,9 @@
     ]
   ],
   "quality_distribution": {
-    "self_service_tagged": 753,
+    "self_service_tagged": 754,
     "probably_not_automatic": 61,
-    "possibly_automatic": 92,
+    "possibly_automatic": 91,
     "unclassified": 24
   },
   "scope": "Paris + 92 + 93 + 94 (administrative boundaries)",
