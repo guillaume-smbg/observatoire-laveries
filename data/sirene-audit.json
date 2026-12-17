@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T19:56:03.492336+00:00",
+  "generated_at": "2026-12-17T11:07:22.332787+00:00",
   "source": "https://recherche-entreprises.api.gouv.fr/search",
-  "registered_candidates": 2354,
+  "registered_candidates": 2353,
   "distinct_osm_proximity_matches": 737,
-  "proximity_pairs": 890,
+  "proximity_pairs": 889,
   "counts_by_department": {
-    "92": 414,
+    "92": 413,
     "75": 1178,
     "93": 414,
     "94": 348
