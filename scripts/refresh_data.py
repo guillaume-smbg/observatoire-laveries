@@ -160,8 +160,15 @@ def collect_demography():
             polygons[code] = {"type": "Feature", "properties": {"id": code}, "geometry": mapping(clipped)}
         except Exception:
             continue
+    towns = json.loads((OUT / 'communes.json').read_text(encoding="utf-8"))
     result = []
     for code, row in housing.items():
+        area = code[:5]
+        if area.startswith("751"):
+            number = int(area[-2:])
+            row["commune"] = f"Paris {number}" + ("er" if number == 1 else "e")
+        elif area in towns:
+            row["commune"] = towns[area]["nom"]
         if row.get("population") is None or code not in matched:
             continue
         row["lat"], row["lon"] = matched[code]

@@ -1,212 +1,79 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Observatoire des laveries</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>*{box-sizing:border-box}body{margin:0;font:15px system-ui;color:#18324b;background:#f5f7fa}header{background:#12334f;color:white;padding:18px}h1{margin:0;font-size:23px}main{display:grid;grid-template-columns:280px 1fr 280px;min-height:68vh}aside{padding:18px;background:white}#map{min-height:500px}input:not([type=checkbox]),select,button{padding:9px;box-sizing:border-box;width:100%;margin:5px 0 12px;border:1px solid #ccc;border-radius:6px}button{background:#1763a6;color:white;cursor:pointer;border:0}.note{color:#626f7c;font-size:13px}.tiny{width:auto;padding:5px 9px;margin:0}.finance h3{margin-top:24px}section.finance{padding:20px;max-width:1000px;margin:auto}.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:9px;text-align:left}@media(max-width:850px){main{display:block}#map{height:55vh}.fields{grid-template-columns:1fr 1fr}}@media(max-width:500px){.fields{grid-template-columns:1fr}}.source-strip{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-block:1px solid #dce4ed;padding:12px 0;margin:15px 0}.source-strip div{min-width:0;overflow-wrap:anywhere}.table-wrap{width:100%;overflow:auto;max-height:480px}.table-wrap th{position:sticky;top:0;background:#f0f4f7}.table-wrap td small{display:block;font-size:11px;color:#637789;white-space:nowrap}.table-wrap td{vertical-align:top}.table-wrap table{min-width:680px}.inline-option{display:flex;align-items:center;gap:10px;margin:15px 0}.inline-option input{width:auto}.result{border-top:1px solid #d7e0ea;margin-top:12px;padding-top:12px}details{margin-top:12px}details summary{cursor:pointer;font-weight:600}input[type=range]{accent-color:#1763a6}.weights input{width:100%}@media(max-width:700px){.source-strip{grid-template-columns:1fr}.finance{padding:14px!important}}.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}.metric-grid>div{border:1px solid #d9e0ea;border-radius:10px;padding:12px;min-width:0}.metric-grid small{display:block;color:#687989}.metric-grid strong{font-size:17px;overflow-wrap:anywhere}.negative{color:#a12a32}.site-footer{margin-top:18px;padding:14px 22px;background:#18324b;color:white;font-size:12px}.site-footer a{color:#d2e6fa}#financial-detailed>button,#rank-dashboard>button,#osm-inventory>button{max-width:370px;margin-right:12px}@media(max-width:760px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.metric-grid{grid-template-columns:1fr}}.appnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.appnav a{display:inline-block;padding:5px 10px;border:1px solid #4b7394;border-radius:6px;color:#e4eef7;text-decoration:none;font-size:13px}.appnav a:hover,.appnav a:focus{background:#28587b;color:#fff}html{scroll-behavior:smooth}main aside h2{font-size:18px}.finance{margin-block:8px 20px!important;background:white;border:1px solid #e1e8f0;border-radius:12px;box-shadow:0 2px 8px rgba(22,44,67,.04)}.finance h2{color:#12334f}.table-wrap tr:hover td{background:#f7fbff}.google-check{display:inline-block;margin-top:5px;font-size:12px;font-weight:600}.google-check:focus-visible{outline:2px solid #2563eb;outline-offset:2px}.map-legend{display:grid;grid-template-columns:1fr;gap:4px;font-size:11px;color:#567}.map-legend span{display:flex;align-items:center;gap:7px}.map-legend i{display:inline-block;flex:none;width:11px;height:11px;border-radius:50%}
-/* UX refresh: align the main map with the district tools and improve reading comfort */
-:root{--ink:#16334a;--muted:#536b7d;--accent:#176fa8;--line:#d9e4ed;--surface:#fff;--page:#eef3f8}
-body{font-size:15px;line-height:1.55;color:var(--ink);background:var(--page)}
-header{padding:20px max(20px,calc((100vw - 1480px)/2))}
-h1{font-size:28px;letter-spacing:-.02em}
-.appnav{gap:8px;margin-top:15px}
-.appnav a{padding:7px 12px;border-radius:999px;border-color:#557690;font-size:13px}
-.appnav a:hover,.appnav a:focus-visible{background:#2a5878}
-main#carte{max-width:1760px;margin:0 auto;padding:18px 20px;gap:16px;grid-template-columns:minmax(240px,275px) minmax(0,1fr) minmax(255px,300px);align-items:stretch}
-main#carte>aside{margin:0;padding:20px;background:var(--surface);border:1px solid #d9e4ed;border-radius:13px;box-shadow:0 5px 18px rgba(27,53,75,.05)}
-main#carte>aside h2{font-size:19px}
-#map{height:min(68vh,760px);min-height:560px;border-radius:12px;overflow:hidden}
-section.finance{max-width:1320px;padding:26px!important}
-.finance h2{font-size:22px;letter-spacing:-.015em}
-.finance h3{font-size:17px}
-.finance button{width:auto;max-width:100%;min-height:40px;padding:9px 14px}
-.finance input:not([type=checkbox]),.finance select{min-height:42px}
-.finance table{font-size:13px}
-.finance th{background:#eaf1f6}
-.finance th,.finance td{padding:11px}
-.table-wrap{border:1px solid #d9e4ed;border-radius:9px}
-.metric-grid{gap:12px}
-.metric-grid>div{background:#fbfdff;padding:14px}
-.metric-grid strong{font-size:19px;font-variant-numeric:tabular-nums}
-main#carte aside .note{line-height:1.55}
-button{transition:background-color .15s ease,filter .15s ease}
-button:hover{filter:brightness(.96)}
-button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f1a13b;outline-offset:2px}
-section{scroll-margin-top:18px}
-@media(max-width:1050px){
- main#carte{grid-template-columns:minmax(220px,260px) minmax(0,1fr) minmax(230px,270px);padding-inline:14px}
- #map{min-height:500px}
- section.finance{max-width:100%;margin-inline:14px!important}
-}
-@media(max-width:850px){
- header{padding:16px}
- main#carte{display:grid;grid-template-columns:1fr;padding:10px;gap:12px}
- main#carte>aside{padding:16px}
- #map{height:58vh;min-height:390px}
- .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
- section.finance{margin:12px 10px 18px!important;padding:18px!important}
-}
-@media(max-width:520px){
- h1{font-size:24px}.appnav{gap:6px}.appnav a{font-size:12px;padding:6px 9px}
- #map{height:52vh;min-height:350px}
- .fields{grid-template-columns:1fr}
- .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
- section.finance{padding:15px!important}
- .table-wrap{max-height:60vh}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
-
-/* Main page UX: short section navigator, clearer map workspace, less visual fatigue */
-:root{scroll-padding-top:72px}
-header{position:relative;z-index:1000}
-.appnav{position:sticky;top:0;z-index:1001;padding:8px max(16px,calc((100vw - 1480px)/2));margin:12px calc(-1 * max(20px,calc((100vw - 1480px)/2))) -4px;background:#12334f;box-shadow:0 5px 14px rgba(0,0,0,.13)}
-.appnav a{white-space:nowrap}
-main#carte{padding-top:20px;align-items:start}
-main#carte>aside{position:relative;min-width:0}
-main#carte>aside:first-child{position:sticky;top:62px;max-height:calc(100vh - 82px);overflow:auto}
-#map{position:sticky;top:70px;height:min(72vh,800px);min-height:540px;box-shadow:0 5px 18px rgba(27,53,75,.09)}
-main#carte>aside:last-child{position:sticky;top:62px;max-height:calc(100vh - 82px);overflow:auto}
-section.finance{width:min(1480px,calc(100% - 40px));max-width:none;margin:16px auto 22px!important;padding:24px 28px!important}
-.finance h2{display:flex;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.finance h3{margin-top:22px;padding-top:8px;color:#24516e}
-.finance .fields{gap:14px 18px}
-.finance label{line-height:1.45}
-.table-wrap{scrollbar-color:#9bb2c3 #eef3f8}
-.finance>p.note{max-width:110ch}
-@media(max-width:850px){
- .appnav{position:static;margin:12px -16px -4px;padding:8px 16px;overflow-x:auto;flex-wrap:nowrap}
- .appnav a{flex:none}
- main#carte>aside:first-child,main#carte>aside:last-child,#map{position:static;max-height:none}
- section.finance{width:calc(100% - 20px);margin:12px auto 18px!important}
-}
-@media(max-width:520px){
- section.finance{width:calc(100% - 16px);padding:16px!important}
- .finance h2{font-size:19px}
- .finance .table-wrap{max-height:58vh}
-}
-
-/* Guided start: explain the intended analysis path before showing the map */
-.journey{width:min(1480px,calc(100% - 40px));margin:20px auto 10px;padding:26px 30px;background:linear-gradient(120deg,#fff 0%,#f5f9fc 100%);border:1px solid #d9e4ed;border-radius:16px;box-shadow:0 8px 26px rgba(27,53,75,.07)}
-.journey h2{margin:0 0 6px;font-size:24px;color:#12334f;letter-spacing:-.02em}
-.journey>p{margin:0;color:#536b7d;max-width:85ch}
-.journey-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-.journey-card{display:flex;min-height:190px;flex-direction:column;align-items:flex-start;padding:18px 20px;border:1px solid #d8e4ed;border-radius:12px;background:#fff;color:#16334a;text-decoration:none;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-.journey-card:hover,.journey-card:focus-visible{transform:translateY(-2px);border-color:#7ca9c6;box-shadow:0 8px 20px rgba(27,53,75,.1)}
-.journey-card.primary{border-color:#78a9c7;background:#f7fbfe}
-.journey-number{font-size:12px;font-weight:800;letter-spacing:.12em;color:#176fa8}
-.journey-card strong{font-size:18px;margin:8px 0}
-.journey-card small{font-size:14px;line-height:1.5;color:#536b7d}
-.journey-action{margin-top:auto;padding-top:14px;font-weight:700;color:#176fa8}
-.journey-note{margin-top:16px!important;padding-top:12px;border-top:1px solid #d9e4ed;font-size:12px}
-#observatory,#rank-dashboard,#osm-inventory,#sirene-census,#financial-detailed{scroll-margin-top:76px}
-@media(max-width:850px){.journey{width:calc(100% - 20px);padding:20px}.journey-cards{grid-template-columns:1fr}.journey-card{min-height:150px}}
-@media(max-width:520px){.journey{width:calc(100% - 16px);margin-top:12px;padding:17px}.journey h2{font-size:21px}.journey-card{padding:16px}}
-@media(prefers-reduced-motion:reduce){.journey-card{transition:none}}
-</style></head><body><header><h1>Observatoire des laveries</h1><div>Paris · Hauts-de-Seine · Seine-Saint-Denis · Val-de-Marne</div><nav class="appnav" aria-label="Sections du site"><a href="#carte">Carte</a><a href="#observatory">Communes</a><a href="./opportunites.html" style="background:#e0f4e9;color:#13334f;border-color:#9ed4bc">★ Comparateur d’emplacements</a><a href="#rank-dashboard">Quartiers IRIS</a><a href="./recensement.html" style="background:#e8f2fa;color:#12334f;border-color:#9fc2dd">Recensement croisé</a><a href="#osm-inventory">Inventaire OSM</a><a href="#sirene-census">Registre SIRENE</a><a href="#financial-detailed">Prévisionnel</a><a href="https://github.com/guillaume-smbg/observatoire-laveries/blob/main/docs/METHODOLOGIE.md" target="_blank" rel="noopener noreferrer">Méthodologie</a></nav></header><section class="journey" aria-labelledby="journey-title">
-<h2 id="journey-title">Choisir un emplacement, en trois étapes</h2>
-<p>Partez d’un quartier ou d’une adresse, examinez la demande et la concurrence, puis comparez les secteurs avant de chiffrer un projet.</p>
-<div class="journey-cards">
-<a class="journey-card primary" href="#carte"><span class="journey-number">01</span><strong>Explorer le territoire</strong><small>Rechercher une adresse, afficher les points recensés et filtrer par département.</small><span class="journey-action">Ouvrir la carte →</span></a>
-<a class="journey-card" href="#observatory"><span class="journey-number">02</span><strong>Évaluer un secteur</strong><small>Consulter les données communales, analyser un point et examiner le classement IRIS.</small><span class="journey-action">Voir l’analyse →</span></a>
-<a class="journey-card" href="./opportunites.html"><span class="journey-number">03</span><strong>Comparer des emplacements</strong><small>Mettre en regard plusieurs quartiers et tester vos hypothèses d’exploitation.</small><span class="journey-action">Ouvrir le comparateur →</span></a>
-</div>
-<p class="journey-note">Les résultats sont exploratoires : les points d’annuaire ne prouvent pas qu’une laverie est ouverte et les scores ne prédisent pas le chiffre d’affaires.</p>
-</section>
-<main id="carte"><aside><h2>Carte exploratoire</h2><p><a href="./opportunites.html" class="buttonlike" style="display:block;text-align:center;background:#116b54;color:white;padding:10px;border-radius:8px;text-decoration:none;font-weight:700">Comparer les 50 quartiers prometteurs ↗</a></p><label>Adresse<input id="address" placeholder="Paris 7e"></label><button id="search">Rechercher</button><label>Département<select id="dept"><option value="">Tous</option><option value="75">Paris (75)</option><option value="92">92</option><option value="93">93</option><option value="94">94</option></select></label><button id="load">Relancer une collecte OSM ponctuelle (non exhaustive)</button><p class="note">Les laveries proviennent d'OpenStreetMap à la demande : inventaire non exhaustif, non vérifié. Aucun établissement fictif n'est présenté comme réel.</p><button id="import">Importer un GeoJSON local</button><button id="export" disabled>Exporter les points en CSV</button><input id="file" type="file" accept=".json,.geojson" hidden></aside><div id="map"></div><aside><h2>Analyse</h2><p id="status">Aucune laverie chargée. Importez les données OSM ou un GeoJSON.</p><div class="map-legend"><span><i style="background:#187647"></i>Libre-service renseigné</span><span><i style="background:#1763a6"></i>Nom évocateur</span><span><i style="background:#db8a40"></i>Pressing/non automatique possible</span><span><i style="background:#7b8793"></i>Non classé</span></div><h2 id="count">0 laverie affichée</h2><p id="point">Cliquez sur la carte pour analyser la concurrence à 300, 500 et 1 000 m.</p><div id="competition" aria-live="polite"></div><p class="note">Distances à vol d’oiseau et points OSM non vérifiés. Statistiques INSEE par quartier et indice exploratoire plus bas.</p></aside></main><section class="finance" id="observatory"><h2>Population et analyse d'implantation</h2><p class="note">Les populations communales proviennent de l'API Géo (DGCL/INSEE) et ne correspondent pas aux habitants à proximité immédiate d'une laverie. Les établissements OSM sont non vérifiés. Aucun score démographique n'est affiché sans données infracommunales importées.</p><button id="municipality-load">Actualiser les populations communales</button><p id="data-status" role="status"></p><div class="fields"><label>Rechercher une commune<input id="municipality-filter" placeholder="Paris, Saint-Denis, 92…"></label><label>Trier les communes<select id="municipality-sort"><option value="population">Population décroissante</option><option value="competition">Points OSM à 1 km croissants</option><option value="name">Nom</option></select></label></div><div style="overflow-x:auto"><table><thead><tr><th>Commune (centrer la carte)</th><th>Dépt.</th><th>Population communale</th><th>OSM à 1 km du centre*</th></tr></thead><tbody id="commune-results"><tr><td colspan="4">Chargement des données publiques…</td></tr></tbody></table></div><p class="note">* Le centre communal n'est pas une implantation recommandée. Le comptage n'est disponible qu'après chargement OSM et ne mesure pas la concurrence dans toute la commune.</p><h3>Fiche emplacement</h3><button id="site-refresh">Analyser le point sélectionné sur la carte</button><div id="site-results">Cliquez sur la carte pour sélectionner un emplacement.</div><button id="site-export">Exporter l'analyse en CSV</button><h3>Importer des données infracommunales vérifiables</h3><p class="note">Import local de cellules géolocalisées : indiquez la source et l'année. Le fichier n'est pas transmis à un serveur. Les pourcentages et populations importés ne sont pas vérifiés automatiquement.</p><button id="demography-template">Télécharger le modèle CSV</button><label>Fichier CSV démographique<input type="file" id="demography-file" accept=".csv,text/csv"></label></section><section class="finance" id="rank-dashboard">
-  <h2>Classement exploratoire des quartiers IRIS</h2>
-  <p class="note">Le score est un <strong>indice de comparaison interne</strong>, pas une prévision de chiffre d'affaires, une preuve de demande ni un avis d'investissement. Les données INSEE 2022 concernent des IRIS entiers ; les établissements OSM sont contributifs et non vérifiés. La concurrence est comptée autour d'un point représentatif de chaque IRIS et non dans tout son périmètre.</p>
-  <p id="observatory-state" class="note" role="status"></p>
-  <div class="source-strip"><div><strong id="iris-source">IRIS : attente des données officielles.</strong></div><div><strong id="osm-source">OSM : attente de l'inventaire.</strong></div></div>
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Explorer · Observatoire des laveries</title><meta name="description" content="Étudier la concurrence, comparer les quartiers et simuler une implantation de laverie à Paris et en petite couronne."><link rel="stylesheet" href="./vendor/leaflet.css"><link rel="stylesheet" href="./interface.css"></head><body><a class="skip" href="#workspace">Aller aux résultats</a><header class="mast"><a href="./#explorer" class="brand"><svg aria-hidden="true" viewBox="0 0 32 36"><path d="M16 34C-13 9 10 2 16 2S45 9 16 34Z" fill="#08755e" stroke="none"/><circle cx="16" cy="15" r="8" stroke="white"/><path stroke="white" d="M9 15q4-3 7 0t7 0"/></svg><span>Observatoire <b>des laveries</b></span></a><nav aria-label="Rubriques"><a href="./#explorer" data-nav="explorer" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5l5-3 6 3 5-3v17l-5 3-6-3-5 3z M9 2v17 M15 5v17"/></svg>Explorer</a><a href="./#comparer" data-nav="comparer" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V9h5v11z M15 20V4h5v16z"/></svg>Comparer<span id="badge" hidden></span></a><a href="./#simuler" data-nav="simuler" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h14v20H5z M8 6h8 M9 11h.3 M15 11h.3 M9 16h.3 M15 16h.3"/></svg>Simuler</a><a href="./#donnees" data-nav="donnees" ><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5a9 3 0 1 0 18 0a9 3 0 1 0-18 0 M3 5v14a9 3 0 0 0 18 0V5 M3 12a9 3 0 0 0 18 0"/></svg>Données</a></nav><small>Paris &amp; petite couronne</small></header>
+<main id="workspace">
+<section id="explorer" class="view">
+<div class="toolbar">
+<form id="find"><div class="searchbox"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0a7 7 0 1 1 14 0M15 15l6 6"/></svg><input type="search" autocomplete="off" id="search" aria-label="Adresse, commune ou quartier" aria-controls="suggestions" placeholder="Adresse, commune ou quartier"><button title="Rechercher" aria-label="Rechercher" type="submit">→</button></div><div id="suggestions" hidden></div></form>
+<select id="radius" aria-label="Rayon d’étude"><option value="300">300 m</option><option value="500" selected>500 m</option><option value="1000">1 km</option></select>
+<button id="filters" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h8m4 0h6M3 17h3m4 0h11M11 4v6h4V4zM6 14v6h4v-6z"/></svg>Filtres</button>
+<button id="switch">Liste</button>
+<label class="inline rivals"><input id="show-competitors" type="checkbox"> Concurrents</label>
+<button id="home-map" class="plain" title="Revenir à la vue régionale">Vue d’ensemble</button></div>
+<dialog id="filter-panel" aria-label="Filtres de recherche"><div class="row"><h2>Filtres</h2><button data-close>Fermer</button></div><div class="fields"><label>Département<select id="dept"><option value="">75, 92, 93, 94</option><option value="75">Paris (75)</option><option value="92">Hauts-de-Seine (92)</option><option value="93">Seine-Saint-Denis (93)</option><option value="94">Val-de-Marne (94)</option></select></label>
+<label>Hypothèse de concurrence<select id="evidence"><option value="dir_multi" selected>Annuaire croisé : au moins 2 sources, nature plausible</option><option value="dir_plausible">Annuaire croisé : toutes les pistes de laverie plausibles</option><option value="dir_all">Annuaire croisé : toutes les fiches, pressings possibles</option><option value="all">Tous points OSM (prudent)</option><option value="plausible">OSM : libre-service + nom de laverie</option><option value="explicit">OSM : libre-service renseigné</option></select></label><label>Part minimale de petits logements<select id="small-share"><option value="0">Aucun seuil</option><option value="30">30 %</option><option value="40">40 %</option><option value="50">50 %</option><option value="60">60 %</option></select></label>
+<label>Couverture géographique minimale<select id="coverage"><option value="0.8" selected>80 % (recommandé)</option><option value="0.9">90 %</option><option value="0.98">98 %</option></select></label>
+<label>Classement<select id="sort"><option value="score">Indice exploratoire</option><option value="housing">Résidences principales</option><option value="small">Petits logements (%)</option><option value="renters">Locataires (%)</option><option value="few">Peu de points OSM</option></select></label>
+<label>Réduire les zones voisines<select id="dedupe"><option value="650" selected>Zones espacées de 650 m</option><option value="0">Toutes les zones IRIS</option><option value="1000">Zones espacées de 1 km</option></select></label><label class="muted" style="display:flex;align-items:center;gap:9px"><input type="checkbox" id="exclude-local" checked style="width:auto"> Écarter mes fiches classées « À exclure » sur ce navigateur</label>
+</div><label class="inline"><input type="checkbox" id="show-mobile"> Voir les concurrents</label>
+<p class="note">Le département filtre les quartiers et les exports de points. La concurrence tient compte de tout le rayon, y compris au-delà du département.</p>
+<div class="actions"><button id="reset-filters">Réinitialiser</button><button data-close class="primary">Voir les résultats</button></div></dialog>
+<div id="canvas"><div id="map" aria-label="Carte interactive des secteurs et laveries"></div>
+<div class="legend"><i></i> Quartier <i></i> Candidat <i></i> Sélection</div>
+<aside id="panel" aria-label="Résultats de l’étude" tabindex="-1"><div id="ranking">
+<div class="row"><h1>Quartiers à explorer</h1><button id="collapse" title="Agrandir la carte" aria-label="Agrandir la carte">×</button></div>
+<p id="rank-note" role="status">Chargement des quartiers…</p>
+<div class="row subtitle"><span>SECTEUR</span><span>INDICE / 100</span></div>
+<div id="top-rows"></div><div class="actions"><button id="download-csv">Liste CSV</button><button id="download-all">Tous les résultats CSV</button></div></div>
+<article id="detail" hidden><div class="row"><button id="back" class="plain">← Quartiers</button><button id="hide" aria-label="Fermer la fiche">×</button></div><div id="place-detail" aria-live="polite"></div>
+<button id="save-place" class="primary wide">Ajouter à la comparaison</button><div class="actions"><button id="print-report">Imprimer / PDF</button><button id="site-csv">Exporter</button></div>
+<details open><summary>Concurrents à proximité</summary><div id="compete-list"></div></details><details><summary>Temps de marche</summary><button id="walk-iso">Calculer 5, 10 et 15 min</button> <button id="walk-clear">Masquer</button><p id="walk-status" role="status"></p></details></article>
+<details class="help"><summary>Comment lire les résultats ?</summary><p>Chaque quartier IRIS est représenté par un point indicatif. Une adresse ou un clic place le cercle au lieu choisi. La population est estimée en répartissant uniformément les données INSEE 2022 dans les contours 2024. Les commerces sont non vérifiés, les distances à vol d’oiseau.</p><p>L’indice pondère logements (38 %), petits logements (25 %), locataires (22 %) et concurrence (15 %). Il ne prédit pas le chiffre d’affaires. Les points hors Paris et petite couronne ne sont pas recensés.</p><a href="#donnees">Sources et options avancées</a></details></aside>
+<button id="open-panel" hidden>Quartiers</button></div></section>
+<section class="view page" id="comparer" hidden><div class="row"><h1>Comparer les sites</h1><a class="button" href="#explorer">+ Explorer</a></div>
+<p id="compare-info"></p><div id="comparison-rows"></div><div class="actions"><button id="export-comparison">Exporter le CSV</button><button id="print-comparison">Imprimer / PDF</button><button id="clear-comparison" class="plain">Vider la sélection</button></div><p class="note">Les flux mensuels sont calculés après emprunt, avant impôt et amortissement. Fréquentation manuelle à 65 %, 100 % et 135 %. Les hypothèses détaillées sont modifiables par site dans Simuler.</p></section>
+<section class="view page" id="simuler" hidden><label>Projet à simuler<select id="project"></select></label><p id="fin-error" role="alert"></p><button id="apply-common" hidden>Appliquer les hypothèses aux autres sites</button><section id="financial-detailed" class="finance">
+  <h2>Prévisionnel</h2><div id="fin-summary" class="metrics" role="status"></div>
+  <p class="note">Hypothèses HT modifiables. Les montants initiaux sont indicatifs. Les hypothèses sont propres au site sélectionné. Le dépôt de garantie est payé sur fonds propres. La simulation libre sert de modèle aux nouveaux sites.<strong>Attention :</strong> tous les montants et prix de ce module sont des <strong>hypothèses illustratives à saisir en euros HT</strong>, pas des devis, ni des données constatées sur le marché. Les recettes et coûts d'une laverie dépendent fortement de l'emplacement, des contrats énergétiques, des machines et de la saisonnalité. Le modèle produit un flux de trésorerie simplifié avant impôts, TVA, amortissements et rémunération.</p>
+  <label>Mode de calcul<select id="f-mode"><option value="detailed">Budget détaillé</option><option value="simple">Budget global</option></select></label>
+<div class="fields" id="simple-inputs" hidden><label>Investissement finançable hors dépôt (€)<input type="number" step="any" id="f-investment" value="155120" min="0" required></label><label>Coût variable HT / cycle (€)<input id="f-variable" type="number" step="any" value="1.655" min="0" required></label><label>Charges fixes hors loyer (€ / mois)<input id="f-fixed" type="number" step="any" min="0" value="1305" required></label></div><h3>Local et investissement</h3>
   <div class="fields">
-    <label>Département<select id="rank-dep"><option value="">75 · 92 · 93 · 94</option><option value="75">75 — Paris</option><option value="92">92 — Hauts-de-Seine</option><option value="93">93 — Seine-Saint-Denis</option><option value="94">94 — Val-de-Marne</option></select></label>
-    <label>Rechercher un quartier ou une commune<input id="rank-search" placeholder="Ex. : Saint-Denis, 75007"></label>
-    <label>Classer selon<select id="rank-sort"><option value="score">Indice exploratoire</option><option value="population">Population IRIS</option><option value="small">Part de logements &lt;40 m²</option><option value="renters">Part de locataires</option><option value="competition">Points OSM proches (croissant)</option></select></label>
-    <label>Rayon de concurrence<select id="rank-radius"><option value="300">300 m</option><option value="500" selected>500 m</option><option value="1000">1 000 m</option></select></label><label>Hypothèse de concurrence<select id="rank-osm-evidence"><option value="all">Tous les points OSM (prudent, pressings possibles)</option><option value="probable">Balise libre-service ou nom évoquant une laverie</option><option value="explicit">Uniquement balise libre-service OSM</option></select></label>
-  </div>
-  <details><summary>Ajuster les pondérations de l'indice expérimental</summary><p class="note">Ces pondérations ne sont pas calibrées sur des chiffres d'affaires observés. Les absences d'établissements OSM ne sont pas des preuves d'absence de concurrence.</p>
-    <div class="fields weights">
-      <label>Nombre de résidences principales <input id="w-households" type="range" min="0" max="100" value="30"></label>
-      <label>Part des petits logements <input id="w-small" type="range" min="0" max="100" value="30"></label>
-      <label>Part des locataires <input id="w-renters" type="range" min="0" max="100" value="25"></label>
-      <label>Concurrence OSM observée <input id="w-competition" type="range" min="0" max="100" value="15"></label>
-    </div>
-  </details>
-  <label class="inline-option"><input id="rank-show-markers" type="checkbox" checked> Afficher les points représentatifs des 100 premiers IRIS sur la carte</label>
-  <label class="inline-option"><input id="rank-show-contours" type="checkbox"> Afficher les contours IRIS et la carte thématique (chargement à la demande)</label>
-  <label>Indicateur à représenter sur les contours<select id="rank-heat-metric"><option value="score">Indice exploratoire (si calculable)</option><option value="small_pct">Part des logements &lt;40 m²</option><option value="renters_pct">Part des locataires</option><option value="population">Nombre d'habitants de l'IRIS</option></select></label>
-  <p id="rank-contour-info" class="note">Le fond IRIS n'est chargé qu'en activant la case correspondante.</p>
-  <p id="rank-summary" role="status">Recherche des données officielles en cours…</p>
-  <div class="table-wrap"><table><thead><tr><th>Commune / IRIS</th><th>Habitants</th><th>Résidences principales</th><th>Log. &lt;40 m²</th><th>Locataires</th><th>OSM proche*</th><th>Indice</th></tr></thead><tbody id="rank-body"></tbody></table></div>
-  <p class="note">* Nombre de points OSM dans le rayon choisi autour du point représentatif de l'IRIS. « ND » = source absente ou incomplète. Les données de recensement et l'inventaire OSM n'ont pas le même millésime.</p>
-  <button id="rank-export">Exporter le tableau complet en CSV</button>
-  <div id="iris-focus" class="result">Cliquez sur une ligne pour explorer un quartier sur la carte.</div>
-</section>
-<section class="finance" id="osm-inventory">
-  <h2>Inventaire OSM et contrôles terrain</h2><p class="note"><a href="./recensement.html">Consulter le recensement croisé OSM, BAUG et Laverie Ouvert, avec les fiches absentes d’OSM et le détail des rapprochements ↗</a></p>
-  <p class="note">La catégorie OpenStreetMap « laundry » peut inclure des pressings. <strong>Rechercher sur Google Maps</strong> ouvre une recherche dans un nouvel onglet : tu peux examiner le statut, les photos et les avis récents. Une fiche Google concordante <strong>ne remplace pas une vérification sur place</strong>. Aucun contrôle Google n'est fait automatiquement, et tes statuts restent enregistrés dans ce navigateur.</p>
-  <div class="fields">
-    <label>Recherche<input id="osm-search" placeholder="Nom, rue ou référence OSM"></label>
-    <label>Département<select id="osm-dept"><option value="">Tous</option><option value="75">75</option><option value="92">92</option><option value="93">93</option><option value="94">94</option></select></label>
-    <label>Fiabilité OSM (indice indicatif)<select id="osm-quality"><option value="">Toutes catégories</option><option value="self_service_tagged">Libre-service explicitement renseigné</option><option value="possibly_automatic">Nom évoquant une laverie</option><option value="probably_not_automatic">Possiblement pressing / non automatique</option><option value="unclassified">Type de laverie indéterminé</option></select></label><label>Rapprochement administratif<select id="osm-sirene"><option value="">Tous les points OSM</option><option value="near">Établissement SIRENE à proximité</option><option value="far">Aucun établissement SIRENE proche</option></select></label><label>Contrôle local<select id="osm-status"><option value="">Tous les statuts</option><option value="pending">À vérifier</option><option value="google_seen">Fiche Google concordante (non vérifié sur place)</option><option value="confirmed">Contrôlé sur place</option><option value="excluded">À exclure</option></select></label>
-  </div>
-  <p id="osm-inventory-summary"></p>
-  <div class="table-wrap"><table><thead><tr><th>Établissement / adresse</th><th>Dépt.</th><th>Indice OSM / SIRENE</th><th>Contrôle local</th></tr></thead><tbody id="osm-inventory-body"></tbody></table></div>
-  <button id="osm-export-reviews">Exporter mes contrôles locaux</button>
-  <p id="osm-audit-details" class="note">Audit du recensement en cours de chargement.</p>
-</section>
-<section class="finance" id="sirene-census">
-<h2>Deuxième source : établissements SIRENE 96.01B</h2>
-<p class="note">Recherche indépendante dans le répertoire administratif français : établissements déclarés actifs, diffusibles et géolocalisés sous le code 96.01B (blanchisserie-teinturerie de détail). <strong>Ces données peuvent inclure des pressings, sièges administratifs et activités sans libre-service.</strong> Elles ne sont donc jamais additionnées automatiquement au nombre de laveries concurrentes OSM. Un rapprochement avec OSM à 45 m est un <strong>indice géographique, pas une confirmation</strong>.</p>
-<p id="sirene-source" role="status">Chargement de la source SIRENE…</p>
-<div class="fields">
-<label>Département<select id="sirene-dept"><option value="">75 · 92 · 93 · 94</option><option value="75">Paris</option><option value="92">Hauts-de-Seine</option><option value="93">Seine-Saint-Denis</option><option value="94">Val-de-Marne</option></select></label>
-<label>Filtre administratif<select id="sirene-scope"><option value="">Tous les établissements déclarés</option><option value="unmapped">Sans OSM proche : à rechercher</option><option value="mapped">Avec OSM proche : à recouper</option><option value="unmapped_name">Priorité : nom commercial évoquant une laverie et aucun OSM proche</option></select></label>
-<label>Recherche par commune/code postal<input id="sirene-search" placeholder="75007, Boulogne…"></label>
-</div>
-<p id="sirene-summary" role="status"></p>
-<div class="table-wrap"><table><thead><tr><th>Nom commercial déclaré / secteur</th><th>Dépt.</th><th>OSM dans 45 m</th><th>Sources à vérifier</th></tr></thead><tbody id="sirene-body"><tr><td colspan="4">Données SIRENE non encore chargées.</td></tr></tbody></table></div>
-<button id="sirene-export">Exporter les candidats administratifs en CSV</button>
-<p><a href="./data/candidats-sirene-sans-osm.csv" download>Télécharger les candidats SIRENE à nom évocateur sans point OSM proche (liste à vérifier) ↗</a></p>
-<p class="note">La liste n'affiche pas les noms personnels des entrepreneurs individuels. Les coordonnées et la situation administrative ne démontrent ni un commerce ouvert au public ni son statut de laverie automatique.</p>
-</section>
-<section id="financial-detailed" class="finance">
-  <h2>Prévisionnel économique détaillé — laverie de 50 m²</h2>
-  <p class="note"><strong>Attention :</strong> tous les montants et prix de ce module sont des <strong>hypothèses illustratives à saisir en euros HT</strong>, pas des devis, ni des données constatées sur le marché. Les recettes et coûts d'une laverie dépendent fortement de l'emplacement, des contrats énergétiques, des machines et de la saisonnalité. Le modèle produit un flux de trésorerie simplifié avant impôts, TVA, amortissements et rémunération.</p>
-  <h3>1 — Local et investissement initial</h3>
-  <div class="fields">
-    <label>Surface du local (m²)<input type="number" id="f-area" min="1" value="50"></label>
+    <label>Surface du local (m²)<input type="number" id="f-area" min="1" value="50" required="" step="any"></label>
     <label>État du local<select id="f-local"><option value="brut">Brut de béton</option><option value="shop" selected>Ancien commerce</option></select></label>
     <label>Équipement<select id="f-equipment"><option value="new" selected>Machines neuves</option><option value="used">Machines d'occasion</option></select></label>
-    <label>Loyer mensuel HT HC (€)<input type="number" id="f-rent" min="0" value="2000"></label>
-    <label>Travaux si brut (€ HT)<input type="number" id="f-works-brut" min="0" value="75000"></label>
-    <label>Travaux ancien commerce (€ HT)<input type="number" id="f-works-shop" min="0" value="40000"></label>
-    <label>Parc de machines neuves (€ HT)<input type="number" id="f-machines-new" min="0" value="78000"></label>
-    <label>Parc de machines d'occasion (€ HT)<input type="number" id="f-machines-used" min="0" value="48000"></label>
-    <label>Nombre de lave-linge (indicatif)<input type="number" id="f-machines" min="1" value="8"></label>
-    <label>Centrale de paiement (€ HT)<input type="number" id="f-kiosk" min="0" value="5000"></label>
-    <label>Caméras et fermeture (€ HT)<input type="number" id="f-video" min="0" value="3500"></label>
-    <label>Snacking/café/casiers (€ HT)<input type="number" id="f-extra" min="0" value="5000"></label>
-    <label>Études, enseigne, mobilier (€ HT)<input type="number" id="f-design" min="0" value="7000"></label>
-    <label>Aléas travaux et équipement (%)<input type="number" id="f-contingency" min="0" max="100" value="12"></label>
-    <label>Dépôt de garantie (mois de loyer)<input type="number" id="f-deposit" min="0" value="3"></label>
+    <label>Loyer mensuel HT HC (€)<input type="number" id="f-rent" min="0" value="2000" required="" step="any"></label>
+    <label>Travaux si brut (€ HT)<input type="number" id="f-works-brut" min="0" value="75000" required="" step="any"></label>
+    <label>Travaux ancien commerce (€ HT)<input type="number" id="f-works-shop" min="0" value="40000" required="" step="any"></label>
+    <label>Parc de machines neuves (€ HT)<input type="number" id="f-machines-new" min="0" value="78000" required="" step="any"></label>
+    <label>Parc de machines d'occasion (€ HT)<input type="number" id="f-machines-used" min="0" value="48000" required="" step="any"></label>
+    <label>Nombre de lave-linge (indicatif)<input type="number" id="f-machines" min="1" value="8" required="" step="1"></label>
+    <label>Centrale de paiement (€ HT)<input type="number" id="f-kiosk" min="0" value="5000" required="" step="any"></label>
+    <label>Caméras et fermeture (€ HT)<input type="number" id="f-video" min="0" value="3500" required="" step="any"></label>
+    <label>Snacking/café/casiers (€ HT)<input type="number" id="f-extra" min="0" value="5000" required="" step="any"></label>
+    <label>Études, enseigne, mobilier (€ HT)<input type="number" id="f-design" min="0" value="7000" required="" step="any"></label>
+    <label>Aléas travaux et équipement (%)<input type="number" id="f-contingency" min="0" max="100" value="12" required="" step="any"></label>
+    <label>Dépôt de garantie (mois de loyer)<input type="number" id="f-deposit" min="0" value="3" required="" step="any"></label>
   </div>
-  <h3>2 — Financement et exploitation</h3>
+  <h3>Financement et exploitation</h3>
   <div class="fields">
-    <label>Financement par emprunt (%)<input type="number" id="f-debt-share" min="0" max="100" value="70"></label>
-    <label>Taux du prêt annuel (%)<input type="number" id="f-rate" min="0" max="100" value="5"></label>
-    <label>Durée du prêt (années)<input type="number" id="f-years" min="1" max="30" value="7"></label>
-    <label>Cycles de lavage/jour (central)<input type="number" id="f-cycles" min="0" value="35"></label>
-    <label>Prix moyen par cycle (€ HT)<input type="number" id="f-price" min="0" step="0.1" value="7"></label>
-    <label>Eau par cycle (€ HT)<input type="number" id="f-water" min="0" step="0.05" value="0.55"></label>
-    <label>Énergie par cycle (€ HT)<input type="number" id="f-power" min="0" step="0.05" value="0.85"></label>
-    <label>Lessive par cycle (€ HT)<input type="number" id="f-detergent" min="0" step="0.05" value="0.15"></label>
-    <label>Commission paiement (%) du prix HT<input type="number" id="f-payment-pct" min="0" max="100" step="0.1" value="1.5"></label>
-    <label>Marge snacking / café / casiers (€ HT/mois)<input type="number" id="f-services" min="0" value="180"></label>
-    <label>Maintenance (€ HT/mois)<input type="number" id="f-maintenance" min="0" value="350"></label>
-    <label>Assurance (€ HT/mois)<input type="number" id="f-insurance" min="0" value="85"></label>
-    <label>Internet / surveillance (€ HT/mois)<input type="number" id="f-internet" min="0" value="80"></label>
-    <label>Ménage et consommables fixes (€ HT/mois)<input type="number" id="f-cleaning" min="0" value="250"></label>
-    <label>Énergie fixe hors cycles (€ HT/mois)<input type="number" id="f-standby" min="0" value="100"></label>
-    <label>Autres charges / taxe (€ HT/mois)<input type="number" id="f-other" min="0" value="170"></label>
-    <label>Personnel / exploitation (€ HT/mois)<input type="number" id="f-labor" min="0" value="0"></label>
-    <label>Provision réparations (€ HT/mois)<input type="number" id="f-repairs" min="0" value="150"></label>
+    <label>Financement par emprunt (%)<input type="number" id="f-debt-share" min="0" max="100" value="70" required="" step="any"></label>
+    <label>Taux du prêt annuel (%)<input type="number" id="f-rate" min="0" max="100" value="5" required="" step="any"></label>
+    <label>Durée du prêt (années)<input type="number" id="f-years" min="1" max="30" value="7" required="" step="1"></label>
+    <label>Cycles de lavage/jour (central)<input type="number" id="f-cycles" min="0" value="35" required="" step="any"></label>
+    <label>Prix moyen par cycle (€ HT)<input type="number" id="f-price" min="0" step="any" value="7" required=""></label>
+    <label>Eau par cycle (€ HT)<input type="number" id="f-water" min="0" step="any" value="0.55" required=""></label>
+    <label>Énergie par cycle (€ HT)<input type="number" id="f-power" min="0" step="any" value="0.85" required=""></label>
+    <label>Lessive par cycle (€ HT)<input type="number" id="f-detergent" min="0" step="any" value="0.15" required=""></label>
+    <label>Commission paiement (%) du prix HT<input type="number" id="f-payment-pct" min="0" max="100" step="any" value="1.5" required=""></label>
+    <label>Marge snacking / café / casiers (€ HT/mois)<input type="number" id="f-services" min="0" value="180" required="" step="any"></label>
+    <label>Maintenance (€ HT/mois)<input type="number" id="f-maintenance" min="0" value="350" required="" step="any"></label>
+    <label>Assurance (€ HT/mois)<input type="number" id="f-insurance" min="0" value="85" required="" step="any"></label>
+    <label>Internet / surveillance (€ HT/mois)<input type="number" id="f-internet" min="0" value="80" required="" step="any"></label>
+    <label>Ménage et consommables fixes (€ HT/mois)<input type="number" id="f-cleaning" min="0" value="250" required="" step="any"></label>
+    <label>Énergie fixe hors cycles (€ HT/mois)<input type="number" id="f-standby" min="0" value="100" required="" step="any"></label>
+    <label>Autres charges / taxe (€ HT/mois)<input type="number" id="f-other" min="0" value="170" required="" step="any"></label>
+    <label>Personnel / exploitation (€ HT/mois)<input type="number" id="f-labor" min="0" value="0" required="" step="any"></label>
+    <label>Provision réparations (€ HT/mois)<input type="number" id="f-repairs" min="0" value="150" required="" step="any"></label>
   </div>
-  <h3>3 — Résultats du scénario choisi</h3>
+  <h3>Résultats mensuels</h3>
   <div class="metric-grid">
     <div><small>Investissement immobilisé</small><strong id="f-out-invest">—</strong></div>
     <div><small>Financement emprunté</small><strong id="f-out-debt">—</strong></div>
@@ -219,11 +86,15 @@ section.finance{width:min(1480px,calc(100% - 40px));max-width:none;margin:16px a
   <p id="f-out-invest-detail" class="note"></p>
   <div class="table-wrap"><table><thead><tr><th>Scénario</th><th>Cycles/jour</th><th>CA lavage/mois HT</th><th>Coûts variables/mois</th><th>Flux exploitation/mois</th><th>Flux après emprunt/mois</th><th>Flux après emprunt/an</th></tr></thead><tbody id="f-result-rows"></tbody></table></div>
   <p id="f-warning" class="note" role="status"></p>
-  <h3>4 — Comparaison des quatre combinaisons d'investissement</h3>
+  <h3>Variantes d’investissement</h3>
   <div class="table-wrap"><table><thead><tr><th>État du local</th><th>Équipement</th><th>Investissement total</th><th>Apport nécessaire</th><th>Mensualité bancaire</th></tr></thead><tbody id="f-compare-rows"></tbody></table></div>
-  <p class="note">Les travaux et équipements sont comparés avec les <strong>montants que tu as saisis</strong>. Les valeurs initiales ne proviennent pas de devis. Le dépôt de garantie reste un décaissement immobilisé, pas une dépense définitive.</p>
+  <p class="note">Le dépôt de garantie immobilise de la trésorerie et reste distinct du coût des travaux.<strong>montants que tu as saisis</strong>. Les valeurs initiales ne proviennent pas de devis. Le dépôt de garantie reste un décaissement immobilisé, pas une dépense définitive.</p>
   <button id="f-export">Exporter le prévisionnel CSV</button><button id="f-copy">Copier la synthèse financière</button><p id="f-copy-status" class="note" role="status"></p>
 </section>
-<footer class="site-footer"><p>Observatoire des laveries — projet indépendant · données d'établissements <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© contributeurs OpenStreetMap</a> non vérifiées · <a href="https://www.insee.fr/fr/statistiques/8647012" target="_blank" rel="noopener noreferrer">INSEE logement RP 2022</a> · <a href="https://www.insee.fr/fr/statistiques/8647014" target="_blank" rel="noopener noreferrer">INSEE population RP 2022</a> · géographie <a href="https://data.iledefrance.fr/explore/dataset/iris/information/" target="_blank" rel="noopener noreferrer">Contours IRIS 2024</a>.</p><p>Les indicateurs et scénarios ne constituent ni un inventaire exhaustif ni une étude de faisabilité certifiée.</p></footer>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>
-const map=L.map('map').setView([48.8566,2.3522],11);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);let data=[],ring,selectedPoint=null;const layer=L.layerGroup().addTo(map);const el=id=>document.getElementById(id);const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function googleSearch(p){const name=String(p.name||'').trim(),generic=!name||name.toLowerCase().startsWith('laverie (nom');const q=generic?'laverie automatique '+Number(p.lat).toFixed(6)+','+Number(p.lon).toFixed(6):[name,p.address,'France'].filter(Boolean).join(', ');return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q)}function show(){layer.clearLayers();let count=0;for(const p of data){if(el('dept').value&&p.dep!==el('dept').value)continue;L.circleMarker([p.lat,p.lon],{radius:6,color:({'self_service_tagged':'#187647','possibly_automatic':'#1763a6','probably_not_automatic':'#db8a40','unclassified':'#7b8793'})[p.quality]||'#7b8793',fillOpacity:.8}).bindPopup('<strong>'+esc(p.name)+'</strong><p>'+esc(p.address)+'</p><small>Source : '+esc(p.source||'OSM')+' · non vérifié</small><p><a href="'+esc(googleSearch(p))+'" target="_blank" rel="noopener noreferrer">Rechercher sur Google Maps ↗</a></p>').addTo(layer);count++}el('count').textContent=count+' laverie(s) affichée(s)';el('export').disabled=!data.length;analyze()}el('dept').onchange=show;function meters(a,b){const rad=Math.PI/180,dlat=(b.lat-a.lat)*rad,dlon=(b.lng-a.lng)*rad,x=Math.sin(dlat/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin(dlon/2)**2;return 12742000*Math.asin(Math.min(1,Math.sqrt(x)))}function analyze(){if(!selectedPoint){el('competition').textContent='Sélectionnez un point sur la carte.';return}const matches=data.filter(p=>!el('dept').value||p.dep===el('dept').value);const dist=matches.map(p=>meters(selectedPoint,{lat:p.lat,lng:p.lon}));const n=r=>dist.filter(d=>d<=r).length;el('competition').innerHTML='<table><tr><th>Rayon</th><th>Points OSM</th></tr>'+[300,500,1000].map(r=>'<tr><td>'+r+' m</td><td>'+n(r)+'</td></tr>').join('')+'</table><p class="note">Distances à vol d’oiseau ; comptage indicatif, pas une mesure exhaustive de la concurrence.</p>'}map.on('click',e=>{selectedPoint=e.latlng;if(ring)map.removeLayer(ring);ring=L.circle(e.latlng,{radius:500,color:'#f97316',fillOpacity:.08}).addTo(map);el('point').textContent='Point sélectionné : '+e.latlng.lat.toFixed(5)+', '+e.latlng.lng.toFixed(5);analyze()});el('search').onclick=async()=>{try{const q=el('address').value.trim();if(!q)return;const r=await fetch('https://api-adresse.data.gouv.fr/search/?q='+encodeURIComponent(q)+'&limit=1');const j=await r.json();const c=j.features?.[0]?.geometry?.coordinates;if(!c)throw Error('Adresse introuvable');map.setView([c[1],c[0]],15)}catch(e){el('status').textContent='Recherche indisponible : '+e.message}};el('import').onclick=()=>el('file').click();el('export').onclick=()=>{const fields=['name','address','dep','lat','lon','source'],quote=x=>'"'+String(x??'').replace(/"/g,'""')+'"',csv=[fields.join(';'),...data.map(p=>fields.map(k=>quote(p[k])).join(';'))].join('\\r\\n');const blob=new Blob(['\\ufeff'+csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='laveries-points-non-verifies.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};el('file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;const j=JSON.parse(await file.text());if(j.type!=='FeatureCollection'||!Array.isArray(j.features))throw Error('FeatureCollection attendue');data=j.features.flatMap(f=>{const c=f.geometry?.coordinates,p=f.properties||{};if(f.geometry?.type!=='Point'||!Array.isArray(c)||!Number.isFinite(c[0])||!Number.isFinite(c[1]))return[];return[{lat:c[1],lon:c[0],dep:String(p.department||''),name:p.name||'Laverie',address:p.address||'',source:p.source||'fichier utilisateur'}]});show();window.dispatchEvent(new CustomEvent('observatoire-data-changed',{detail:{kind:'import'}}));el('status').textContent=data.length+' points importés depuis votre fichier. Provenance et activité non vérifiées.'}catch(e){el('status').textContent='Import impossible : '+e.message}};el('load').onclick=async()=>{el('status').textContent='Interrogation d’OpenStreetMap en cours…';const query='[out:json][timeout:60];(nwr["shop"="laundry"](48.68,2.10,49.04,2.62);nwr["amenity"="laundry"](48.68,2.10,49.04,2.62););out center;';try{const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),85000);let response;try{response=await fetch('https://overpass.private.coffee/api/interpreter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'data='+encodeURIComponent(query),signal:ctrl.signal})}finally{clearTimeout(timer)}if(!response.ok)throw Error('Overpass '+response.status);const json=await response.json(),seen=new Set();data=[];for(const p of json.elements||[]){const lat=p.lat??p.center?.lat,lon=p.lon??p.center?.lon,key=p.type+':'+p.id;if(!Number.isFinite(lat)||!Number.isFinite(lon)||seen.has(key))continue;seen.add(key);const t=p.tags||{};data.push({lat,lon,dep:(t['addr:postcode']||'').slice(0,2),name:t.name||'Laverie (nom inconnu)',address:[t['addr:housenumber'],t['addr:street'],t['addr:city']].filter(Boolean).join(' '),source:'OpenStreetMap '+key})}show();window.dispatchEvent(new CustomEvent('observatoire-data-changed',{detail:{kind:'overpass'}}));el('status').textContent=data.length+' points OSM chargés dans un rectangle approximatif. Vérification des départements, doublons et activité réelle non effectuée.'}catch(e){el('status').textContent='Chargement impossible : '+e.message+'. Réessayez ultérieurement.'}};</script><script src="./observatoire.js"></script><script src="./analytics.js"></script><script src="./advanced-finance.js"></script></body></html>
+</section>
+<section class="view page" id="donnees" hidden><h1>Données et contrôles</h1>
+<p id="sources"></p><div class="choices"><a class="choice" href="./recensement.html"><strong>Recensement croisé →</strong>Vérifier une laverie, ajouter une note ou écarter un doublon.</a><button data-tab="osm-inventory"><strong>Inventaire OSM</strong>Consulter les points et les contrôles associés.</button><button data-tab="sirene-census"><strong>Registre SIRENE</strong>Examiner les établissements administratifs.</button><button data-tab="rank-dashboard"><strong>Analyse IRIS</strong>Pondérer l’indice et afficher les contours sur la carte.</button><button data-tab="observatory"><strong>Communes et imports</strong>Population, données locales et collecte ponctuelle.</button><button data-tab="backup"><strong>Mes sauvegardes</strong>Exporter ou restaurer les projets et vérifications.</button></div>
+<div id="backup" class="tool" hidden><h2>Sauvegarde complète</h2><p>Projets, hypothèses, sélection, filtres et contrôles restent dans ce navigateur. Enregistrer une copie avant de changer d’appareil. Les imports de points temporaires ne sont pas inclus.</p><button id="save-all">Exporter mes données JSON</button><label>Restaurer une sauvegarde<input type="file" id="restore-all" accept=".json"></label><p role="status" id="restore-info"></p></div>
+<div id="tools"></div><p id="export-note" class="note"></p><div class="actions"><button id="export">Exporter les points filtrés CSV</button><a href="https://github.com/guillaume-smbg/observatoire-laveries/blob/main/docs/METHODOLOGIE.md" target="_blank" rel="noopener">Méthodologie ↗</a></div><p class="note">Sources : © contributeurs OpenStreetMap, BAUG, Laverie Ouvert, INSEE RP 2022, IGN–INSEE 2024, API Géo et Géoplateforme. Les adresses géocodées ne garantissent pas la présence d’un commerce.</p></section>
+</main><div id="notice" role="status" hidden></div>
+<script src="./vendor/leaflet.js"></script><script src="./shared.js"></script><script src="./advanced-finance.js"></script><script src="./opportunites.js"></script></body></html>

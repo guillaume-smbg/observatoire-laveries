@@ -1,23 +1,17 @@
 # Observatoire des laveries
 
-[**Ouvrir la carte publique**](https://guillaume-smbg.github.io/observatoire-laveries/) · [**Comparer les quartiers / opportunités**](https://guillaume-smbg.github.io/observatoire-laveries/opportunites.html) · [**Recensement croisé OSM, BAUG et Laverie Ouvert**](https://guillaume-smbg.github.io/observatoire-laveries/recensement.html) · [Méthodologie](docs/METHODOLOGIE.md)
+[Explorer](https://guillaume-smbg.github.io/observatoire-laveries/#explorer) · [Comparer](https://guillaume-smbg.github.io/observatoire-laveries/#comparer) · [Simuler](https://guillaume-smbg.github.io/observatoire-laveries/#simuler) · [Données](https://guillaume-smbg.github.io/observatoire-laveries/#donnees) · [Méthode](docs/METHODOLOGIE.md)
 
-Application publique **100 % gratuite**, indépendante de SMBG, hébergée dans son propre dépôt GitHub Pages, sans Cloudflare.
+Application statique indépendante sur GitHub Pages. Les chiffres actualisés et les dates figurent dans **Données**. Les adresses de commerces sont des pistes à vérifier sur place.
 
-## Fonctionnalités disponibles
+## Utilisation
 
-- Carte Leaflet/OpenStreetMap, recherche par adresse, filtres, distances de concurrence de 300, 500 et 1 000 m, exports GeoJSON/CSV et liens de recherche Google Maps.
-- **Recensement indépendant OSM** à partir d'un téléchargement intégral de l'extrait Île-de-France de Geofabrik, découpage aux limites administratives des quatre départements, distinction des indications de libre-service et audit des ajouts, suppressions et doublons potentiels.
-- **Nouvel inventaire croisé OSM + BAUG + Laverie Ouvert** : 1 658 candidats issus de 2 846 entrées brutes, dont 1 479 géolocalisés par les annuaires et 44 adresses supplémentaires proposées par l’IGN/BAN (1 523 positions au total), 729 absents d'OSM et 858 recoupés par plusieurs sources. Ces chiffres sont des **candidats non vérifiés**, pas des laveries actives confirmées. [Audit détaillé](docs/RECENSEMENT_CROISE.md).
-- **Deuxième source officielle SIRENE** : balayage paginé des établissements actifs et diffusibles sous le code 96.01B, rapprochements géographiques avec OSM à 45 m (indice seulement) et liste de candidats à examiner.
-- **INSEE RP 2022 / géographie IRIS 2024** : habitants, résidences principales, proportions de petits logements et de locataires ; carte thématique et classement exploratoire pondéré.
-- Contrôles locaux manuels (Google Maps, contrôle terrain, exclusions, type constaté, notes et référence), enregistrés dans le navigateur, exportables et restaurables en JSON.
-- **Géocodage IGN/BAN** : 44 adresses complémentaires correctement rapprochées sur 179 fiches auparavant sans coordonnées, avec contrôle du numéro, du code postal et du niveau de correspondance. 135 restent non localisées ; une position d’adresse ne prouve pas l’existence d’un commerce.
-- **Liste de vérification complète** : 1 658 fiches, avec les niveaux A (384), B (641) et C (633), liens Google Maps et motifs de priorité. [Télécharger le CSV de contrôle](data/verification-prioritaire.csv).
-- **Page distincte Opportunités** : estimation des habitants, logements et concurrence à 300 / 500 / 1 000 m par intersection surfacique des IRIS ; 50 secteurs espacés et filtrables, carte, fiche détaillée et concurrence issue du recensement croisé (plusieurs scénarios de fiabilité) ; isochrones piétons Valhalla à la demande lorsqu’ils sont disponibles. Les estimations reposent sur une hypothèse de distribution uniforme dans chaque IRIS et ne sont pas des comptages piétons.
-- **Comparaison de six zones** : sélection sauvegardée localement, loyer et fréquentation modifiables par zone, prévisionnels prudent/central/dynamique (65/100/135 %), export CSV et fiche imprimable / enregistrable en PDF depuis le navigateur.
-- Simulateur d'investissement et de trésorerie à trois scénarios, comparaisons des travaux et de l'équipement, financement, analyses de sensibilité.
-- Tests automatisés JavaScript, navigateur Chromium et GitHub Actions.
+- Dans **Explorer**, saisir une commune, un code postal ou une adresse, ou placer un point sur la carte. Les rayons sont de 300, 500 et 1 000 m. La liste est limitée à 50 secteurs espacés, avec un export séparé de tous les résultats.
+- Dans **Comparer**, modifier le loyer et la fréquentation de six emplacements au plus. Les trois scénarios et les seuils utilisent le modèle détaillé de **Simuler**. Le dépôt de garantie est hors emprunt.
+- Dans **Simuler**, régler les hypothèses par site ou les appliquer aux autres emplacements. La simulation libre sert de modèle aux nouveaux projets.
+- Dans **Données**, accéder à la [vérification terrain](recensement.html), aux inventaires, aux statistiques, aux imports et à la sauvegarde complète. Les données saisies sont conservées dans le navigateur. Exporter le JSON avant de changer de poste ou de vider le stockage.
+- Leaflet 1.9.4 est distribué sous licence [BSD 2 clauses](vendor/LICENSE). Les fonds OpenStreetMap, le géocodage IGN, les trajets Valhalla et les actualisations manuelles utilisent des services externes.
+- Lancer localement avec `python3 -m http.server 4173`. Les tests se trouvent dans `tests/`. La liste des communes et codes postaux provient de l’API Géo au 21 décembre 2026.
 
 ## Audit du recensement — 18 novembre 2026
 

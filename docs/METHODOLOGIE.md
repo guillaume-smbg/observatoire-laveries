@@ -1,6 +1,16 @@
 # Méthodologie et limites — Observatoire des laveries
 
-Dernière conception : 18 novembre 2026. Projet public exploratoire, gratuit et indépendant.
+Mise à jour du 21 décembre 2026. Projet public exploratoire, gratuit et indépendant.
+
+## Parcours carte et comparaison
+
+Le rayon et les sources sont partagés entre les fiches et le comparatif. Le filtre département limite la prospection et l’export des points. Les concurrents du rayon restent comptés de part et d’autre des limites administratives, dans la couverture des quatre départements. Les distances utilisent 111 132 mètres par degré de latitude et 111 320 × cos(48,85°) par degré de longitude. Le calcul du site et celui du traitement périodique utilisent ainsi les mêmes unités.
+
+La carte rapproche les codes IRIS de la liste des [communes](https://geo.api.gouv.fr/) du 21 décembre 2026. Les secteurs classés sont centrés sur un point représentatif. Pour un clic ou une adresse IGN, le cercle est centré sur les coordonnées retenues et les intersections avec les quartiers sont recalculées sur l’appareil avec un polygone à 80 côtés. Une adresse approximative est signalée. La base INSEE conserve son millésime d’origine.
+
+Les points rapprochés d’un unique identifiant OpenStreetMap sans ambiguïté reprennent le dernier contrôle local. Les doublons potentiels restent à examiner séparément. La sauvegarde des projets contient aussi les hypothèses et les notes, et doit être conservée dans un emplacement privé. Les fichiers cartographiques temporaires ne sont pas inclus.
+
+Le budget global des anciens projets est conservé dans le mode simplifié. En mode détaillé, le prêt est calculé sur les travaux, équipements et frais, aléas compris. Le dépôt de garantie est ajouté aux fonds propres. Ce choix maintient l’échéance bancaire constante pendant la comparaison des loyers. Les données du prévisionnel sont illustratives.
 
 ## 1. Sources réellement utilisées
 - **INSEE, recensement de la population 2022, base IRIS Logement** : https://www.insee.fr/fr/statistiques/8647012 . Variables : `P22_RP` (résidences principales), `P22_RP_M30M2`, `P22_RP_3040M2`, `P22_RP_LOC`. Part de petits logements : (moins de 30 m² + 30 à moins de 40 m²) / résidences principales. Part locataire : résidences principales occupées par des locataires / résidences principales.
@@ -19,7 +29,7 @@ Le script `scripts/refresh_data.py` télécharge les sources publiques officiell
 Une source indisponible ne doit pas être remplacée par un tableau inventé. Le navigateur signale la donnée manquante et retire les classements impossibles. La mise à jour est planifiée chaque lundi, avec déclenchement manuel possible dans GitHub Actions. La fréquence ne garantit pas le bon fonctionnement des API externes ; consultez les rapports de workflow.
 
 ## 3. Analyse de concurrence
-- Nombre de points OSM à 300, 500 et 1 000 mètres, distance à vol d'oiseau (formule de Haversine).
+- Nombre de points OSM à 300, 500 et 1 000 mètres, distance à vol d’oiseau par projection métrique locale.
 - Les établissements de part et d'autre des frontières départementales sont inclus dans le calcul si les quatre collectes ont abouti.
 - Le décompte est **non exhaustif et non vérifié** ; une absence sur OSM ne signifie pas absence de laverie.
 - L'analyse par IRIS utilise un point représentatif de sa géométrie, **pas** la totalité de sa zone ni un temps de marche piéton.

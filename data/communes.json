@@ -1,0 +1,1256 @@
+{
+ "75056": {
+  "nom": "Paris",
+  "code": "75056",
+  "population": 2103778,
+  "codesPostaux": [
+   "75001",
+   "75002",
+   "75003",
+   "75004",
+   "75005",
+   "75006",
+   "75007",
+   "75008",
+   "75009",
+   "75010",
+   "75011",
+   "75012",
+   "75013",
+   "75014",
+   "75015",
+   "75016",
+   "75017",
+   "75018",
+   "75019",
+   "75020",
+   "75116"
+  ],
+  "lat": 48.8589,
+  "lon": 2.347
+ },
+ "92002": {
+  "nom": "Antony",
+  "code": "92002",
+  "population": 64263,
+  "codesPostaux": [
+   "92160"
+  ],
+  "lat": 48.7507,
+  "lon": 2.2976
+ },
+ "92004": {
+  "nom": "Asnières-sur-Seine",
+  "code": "92004",
+  "population": 93941,
+  "codesPostaux": [
+   "92600"
+  ],
+  "lat": 48.9181,
+  "lon": 2.2935
+ },
+ "92007": {
+  "nom": "Bagneux",
+  "code": "92007",
+  "population": 44572,
+  "codesPostaux": [
+   "92220"
+  ],
+  "lat": 48.798,
+  "lon": 2.3093
+ },
+ "92009": {
+  "nom": "Bois-Colombes",
+  "code": "92009",
+  "population": 28909,
+  "codesPostaux": [
+   "92270"
+  ],
+  "lat": 48.9151,
+  "lon": 2.2688
+ },
+ "92012": {
+  "nom": "Boulogne-Billancourt",
+  "code": "92012",
+  "population": 119019,
+  "codesPostaux": [
+   "92100"
+  ],
+  "lat": 48.8375,
+  "lon": 2.2429
+ },
+ "92014": {
+  "nom": "Bourg-la-Reine",
+  "code": "92014",
+  "population": 21019,
+  "codesPostaux": [
+   "92340"
+  ],
+  "lat": 48.7801,
+  "lon": 2.3167
+ },
+ "92019": {
+  "nom": "Châtenay-Malabry",
+  "code": "92019",
+  "population": 35825,
+  "codesPostaux": [
+   "92290"
+  ],
+  "lat": 48.7697,
+  "lon": 2.2603
+ },
+ "92020": {
+  "nom": "Châtillon",
+  "code": "92020",
+  "population": 36705,
+  "codesPostaux": [
+   "92320"
+  ],
+  "lat": 48.8031,
+  "lon": 2.2887
+ },
+ "92022": {
+  "nom": "Chaville",
+  "code": "92022",
+  "population": 20594,
+  "codesPostaux": [
+   "92370"
+  ],
+  "lat": 48.8091,
+  "lon": 2.191
+ },
+ "92023": {
+  "nom": "Clamart",
+  "code": "92023",
+  "population": 58576,
+  "codesPostaux": [
+   "92140"
+  ],
+  "lat": 48.7957,
+  "lon": 2.2518
+ },
+ "92024": {
+  "nom": "Clichy",
+  "code": "92024",
+  "population": 64410,
+  "codesPostaux": [
+   "92110"
+  ],
+  "lat": 48.9041,
+  "lon": 2.3041
+ },
+ "92025": {
+  "nom": "Colombes",
+  "code": "92025",
+  "population": 91053,
+  "codesPostaux": [
+   "92700"
+  ],
+  "lat": 48.9218,
+  "lon": 2.2469
+ },
+ "92026": {
+  "nom": "Courbevoie",
+  "code": "92026",
+  "population": 82902,
+  "codesPostaux": [
+   "92400"
+  ],
+  "lat": 48.8976,
+  "lon": 2.2574
+ },
+ "92032": {
+  "nom": "Fontenay-aux-Roses",
+  "code": "92032",
+  "population": 24070,
+  "codesPostaux": [
+   "92260"
+  ],
+  "lat": 48.7895,
+  "lon": 2.2876
+ },
+ "92033": {
+  "nom": "Garches",
+  "code": "92033",
+  "population": 17743,
+  "codesPostaux": [
+   "92380"
+  ],
+  "lat": 48.8469,
+  "lon": 2.1861
+ },
+ "92035": {
+  "nom": "La Garenne-Colombes",
+  "code": "92035",
+  "population": 30197,
+  "codesPostaux": [
+   "92250"
+  ],
+  "lat": 48.9071,
+  "lon": 2.2437
+ },
+ "92036": {
+  "nom": "Gennevilliers",
+  "code": "92036",
+  "population": 50979,
+  "codesPostaux": [
+   "92230"
+  ],
+  "lat": 48.9319,
+  "lon": 2.288
+ },
+ "92040": {
+  "nom": "Issy-les-Moulineaux",
+  "code": "92040",
+  "population": 67669,
+  "codesPostaux": [
+   "92130"
+  ],
+  "lat": 48.824,
+  "lon": 2.2628
+ },
+ "92044": {
+  "nom": "Levallois-Perret",
+  "code": "92044",
+  "population": 68092,
+  "codesPostaux": [
+   "92300"
+  ],
+  "lat": 48.8946,
+  "lon": 2.2874
+ },
+ "92046": {
+  "nom": "Malakoff",
+  "code": "92046",
+  "population": 30557,
+  "codesPostaux": [
+   "92240"
+  ],
+  "lat": 48.817,
+  "lon": 2.2943
+ },
+ "92047": {
+  "nom": "Marnes-la-Coquette",
+  "code": "92047",
+  "population": 1752,
+  "codesPostaux": [
+   "92430"
+  ],
+  "lat": 48.8286,
+  "lon": 2.1689
+ },
+ "92048": {
+  "nom": "Meudon",
+  "code": "92048",
+  "population": 46334,
+  "codesPostaux": [
+   "92190",
+   "92360"
+  ],
+  "lat": 48.8028,
+  "lon": 2.2288
+ },
+ "92049": {
+  "nom": "Montrouge",
+  "code": "92049",
+  "population": 46324,
+  "codesPostaux": [
+   "92120"
+  ],
+  "lat": 48.8159,
+  "lon": 2.3163
+ },
+ "92050": {
+  "nom": "Nanterre",
+  "code": "92050",
+  "population": 97783,
+  "codesPostaux": [
+   "92000"
+  ],
+  "lat": 48.8974,
+  "lon": 2.2018
+ },
+ "92051": {
+  "nom": "Neuilly-sur-Seine",
+  "code": "92051",
+  "population": 59538,
+  "codesPostaux": [
+   "92200"
+  ],
+  "lat": 48.8862,
+  "lon": 2.2651
+ },
+ "92060": {
+  "nom": "Le Plessis-Robinson",
+  "code": "92060",
+  "population": 28848,
+  "codesPostaux": [
+   "92350"
+  ],
+  "lat": 48.7815,
+  "lon": 2.2592
+ },
+ "92062": {
+  "nom": "Puteaux",
+  "code": "92062",
+  "population": 44002,
+  "codesPostaux": [
+   "92800"
+  ],
+  "lat": 48.8824,
+  "lon": 2.2384
+ },
+ "92063": {
+  "nom": "Rueil-Malmaison",
+  "code": "92063",
+  "population": 82874,
+  "codesPostaux": [
+   "92500"
+  ],
+  "lat": 48.8717,
+  "lon": 2.1806
+ },
+ "92064": {
+  "nom": "Saint-Cloud",
+  "code": "92064",
+  "population": 29855,
+  "codesPostaux": [
+   "92210"
+  ],
+  "lat": 48.844,
+  "lon": 2.2032
+ },
+ "92071": {
+  "nom": "Sceaux",
+  "code": "92071",
+  "population": 20884,
+  "codesPostaux": [
+   "92330"
+  ],
+  "lat": 48.776,
+  "lon": 2.2963
+ },
+ "92072": {
+  "nom": "Sèvres",
+  "code": "92072",
+  "population": 22303,
+  "codesPostaux": [
+   "92310"
+  ],
+  "lat": 48.8223,
+  "lon": 2.2056
+ },
+ "92073": {
+  "nom": "Suresnes",
+  "code": "92073",
+  "population": 48956,
+  "codesPostaux": [
+   "92150"
+  ],
+  "lat": 48.871,
+  "lon": 2.2183
+ },
+ "92075": {
+  "nom": "Vanves",
+  "code": "92075",
+  "population": 28622,
+  "codesPostaux": [
+   "92170"
+  ],
+  "lat": 48.8214,
+  "lon": 2.2869
+ },
+ "92076": {
+  "nom": "Vaucresson",
+  "code": "92076",
+  "population": 8432,
+  "codesPostaux": [
+   "92420"
+  ],
+  "lat": 48.8377,
+  "lon": 2.1628
+ },
+ "92077": {
+  "nom": "Ville-d'Avray",
+  "code": "92077",
+  "population": 11089,
+  "codesPostaux": [
+   "92410"
+  ],
+  "lat": 48.8215,
+  "lon": 2.1759
+ },
+ "92078": {
+  "nom": "Villeneuve-la-Garenne",
+  "code": "92078",
+  "population": 26021,
+  "codesPostaux": [
+   "92390"
+  ],
+  "lat": 48.9354,
+  "lon": 2.3231
+ },
+ "93001": {
+  "nom": "Aubervilliers",
+  "code": "93001",
+  "population": 88365,
+  "codesPostaux": [
+   "93300"
+  ],
+  "lat": 48.9128,
+  "lon": 2.3886
+ },
+ "93005": {
+  "nom": "Aulnay-sous-Bois",
+  "code": "93005",
+  "population": 87599,
+  "codesPostaux": [
+   "93600"
+  ],
+  "lat": 48.9457,
+  "lon": 2.4918
+ },
+ "93006": {
+  "nom": "Bagnolet",
+  "code": "93006",
+  "population": 43086,
+  "codesPostaux": [
+   "93170"
+  ],
+  "lat": 48.8671,
+  "lon": 2.4252
+ },
+ "93007": {
+  "nom": "Le Blanc-Mesnil",
+  "code": "93007",
+  "population": 62376,
+  "codesPostaux": [
+   "93150"
+  ],
+  "lat": 48.9372,
+  "lon": 2.4576
+ },
+ "93008": {
+  "nom": "Bobigny",
+  "code": "93008",
+  "population": 56927,
+  "codesPostaux": [
+   "93000"
+  ],
+  "lat": 48.9073,
+  "lon": 2.4432
+ },
+ "93010": {
+  "nom": "Bondy",
+  "code": "93010",
+  "population": 50595,
+  "codesPostaux": [
+   "93140"
+  ],
+  "lat": 48.9036,
+  "lon": 2.4846
+ },
+ "93013": {
+  "nom": "Le Bourget",
+  "code": "93013",
+  "population": 15925,
+  "codesPostaux": [
+   "93350"
+  ],
+  "lat": 48.9378,
+  "lon": 2.4287
+ },
+ "93014": {
+  "nom": "Clichy-sous-Bois",
+  "code": "93014",
+  "population": 29354,
+  "codesPostaux": [
+   "93390"
+  ],
+  "lat": 48.9081,
+  "lon": 2.5432
+ },
+ "93015": {
+  "nom": "Coubron",
+  "code": "93015",
+  "population": 5175,
+  "codesPostaux": [
+   "93470"
+  ],
+  "lat": 48.9173,
+  "lon": 2.5759
+ },
+ "93027": {
+  "nom": "La Courneuve",
+  "code": "93027",
+  "population": 47167,
+  "codesPostaux": [
+   "93120"
+  ],
+  "lat": 48.9341,
+  "lon": 2.3986
+ },
+ "93029": {
+  "nom": "Drancy",
+  "code": "93029",
+  "population": 72390,
+  "codesPostaux": [
+   "93700"
+  ],
+  "lat": 48.925,
+  "lon": 2.4446
+ },
+ "93030": {
+  "nom": "Dugny",
+  "code": "93030",
+  "population": 11700,
+  "codesPostaux": [
+   "93440"
+  ],
+  "lat": 48.9494,
+  "lon": 2.4255
+ },
+ "93031": {
+  "nom": "Épinay-sur-Seine",
+  "code": "93031",
+  "population": 52833,
+  "codesPostaux": [
+   "93800"
+  ],
+  "lat": 48.9544,
+  "lon": 2.3172
+ },
+ "93032": {
+  "nom": "Gagny",
+  "code": "93032",
+  "population": 42313,
+  "codesPostaux": [
+   "93220"
+  ],
+  "lat": 48.8826,
+  "lon": 2.545
+ },
+ "93033": {
+  "nom": "Gournay-sur-Marne",
+  "code": "93033",
+  "population": 7320,
+  "codesPostaux": [
+   "93460"
+  ],
+  "lat": 48.8607,
+  "lon": 2.5761
+ },
+ "93039": {
+  "nom": "L'Île-Saint-Denis",
+  "code": "93039",
+  "population": 8696,
+  "codesPostaux": [
+   "93450"
+  ],
+  "lat": 48.9465,
+  "lon": 2.3204
+ },
+ "93045": {
+  "nom": "Les Lilas",
+  "code": "93045",
+  "population": 23843,
+  "codesPostaux": [
+   "93260"
+  ],
+  "lat": 48.8821,
+  "lon": 2.4207
+ },
+ "93046": {
+  "nom": "Livry-Gargan",
+  "code": "93046",
+  "population": 47228,
+  "codesPostaux": [
+   "93190"
+  ],
+  "lat": 48.9184,
+  "lon": 2.5351
+ },
+ "93047": {
+  "nom": "Montfermeil",
+  "code": "93047",
+  "population": 28703,
+  "codesPostaux": [
+   "93370"
+  ],
+  "lat": 48.8976,
+  "lon": 2.5678
+ },
+ "93048": {
+  "nom": "Montreuil",
+  "code": "93048",
+  "population": 111934,
+  "codesPostaux": [
+   "93100"
+  ],
+  "lat": 48.8637,
+  "lon": 2.4491
+ },
+ "93049": {
+  "nom": "Neuilly-Plaisance",
+  "code": "93049",
+  "population": 21941,
+  "codesPostaux": [
+   "93360"
+  ],
+  "lat": 48.8641,
+  "lon": 2.5097
+ },
+ "93050": {
+  "nom": "Neuilly-sur-Marne",
+  "code": "93050",
+  "population": 39800,
+  "codesPostaux": [
+   "93330"
+  ],
+  "lat": 48.8645,
+  "lon": 2.5419
+ },
+ "93051": {
+  "nom": "Noisy-le-Grand",
+  "code": "93051",
+  "population": 72978,
+  "codesPostaux": [
+   "93160"
+  ],
+  "lat": 48.8327,
+  "lon": 2.556
+ },
+ "93053": {
+  "nom": "Noisy-le-Sec",
+  "code": "93053",
+  "population": 45510,
+  "codesPostaux": [
+   "93130"
+  ],
+  "lat": 48.8917,
+  "lon": 2.4578
+ },
+ "93055": {
+  "nom": "Pantin",
+  "code": "93055",
+  "population": 61929,
+  "codesPostaux": [
+   "93500"
+  ],
+  "lat": 48.9006,
+  "lon": 2.4085
+ },
+ "93057": {
+  "nom": "Les Pavillons-sous-Bois",
+  "code": "93057",
+  "population": 25804,
+  "codesPostaux": [
+   "93320"
+  ],
+  "lat": 48.907,
+  "lon": 2.5057
+ },
+ "93061": {
+  "nom": "Le Pré-Saint-Gervais",
+  "code": "93061",
+  "population": 16993,
+  "codesPostaux": [
+   "93310"
+  ],
+  "lat": 48.884,
+  "lon": 2.4054
+ },
+ "93062": {
+  "nom": "Le Raincy",
+  "code": "93062",
+  "population": 14735,
+  "codesPostaux": [
+   "93340"
+  ],
+  "lat": 48.8959,
+  "lon": 2.5196
+ },
+ "93063": {
+  "nom": "Romainville",
+  "code": "93063",
+  "population": 37152,
+  "codesPostaux": [
+   "93230"
+  ],
+  "lat": 48.8849,
+  "lon": 2.4391
+ },
+ "93064": {
+  "nom": "Rosny-sous-Bois",
+  "code": "93064",
+  "population": 47180,
+  "codesPostaux": [
+   "93110"
+  ],
+  "lat": 48.8744,
+  "lon": 2.4872
+ },
+ "93066": {
+  "nom": "Saint-Denis",
+  "code": "93066",
+  "population": 149077,
+  "codesPostaux": [
+   "93200",
+   "93210",
+   "93380"
+  ],
+  "lat": 48.9378,
+  "lon": 2.3657
+ },
+ "93070": {
+  "nom": "Saint-Ouen-sur-Seine",
+  "code": "93070",
+  "population": 53615,
+  "codesPostaux": [
+   "93400"
+  ],
+  "lat": 48.9118,
+  "lon": 2.3329
+ },
+ "93071": {
+  "nom": "Sevran",
+  "code": "93071",
+  "population": 52535,
+  "codesPostaux": [
+   "93270"
+  ],
+  "lat": 48.9378,
+  "lon": 2.5311
+ },
+ "93072": {
+  "nom": "Stains",
+  "code": "93072",
+  "population": 41388,
+  "codesPostaux": [
+   "93240"
+  ],
+  "lat": 48.9578,
+  "lon": 2.3868
+ },
+ "93073": {
+  "nom": "Tremblay-en-France",
+  "code": "93073",
+  "population": 38348,
+  "codesPostaux": [
+   "93290"
+  ],
+  "lat": 48.9744,
+  "lon": 2.5481
+ },
+ "93074": {
+  "nom": "Vaujours",
+  "code": "93074",
+  "population": 8007,
+  "codesPostaux": [
+   "93410"
+  ],
+  "lat": 48.9338,
+  "lon": 2.5799
+ },
+ "93077": {
+  "nom": "Villemomble",
+  "code": "93077",
+  "population": 29795,
+  "codesPostaux": [
+   "93250"
+  ],
+  "lat": 48.8866,
+  "lon": 2.5085
+ },
+ "93078": {
+  "nom": "Villepinte",
+  "code": "93078",
+  "population": 41470,
+  "codesPostaux": [
+   "93420"
+  ],
+  "lat": 48.956,
+  "lon": 2.5323
+ },
+ "93079": {
+  "nom": "Villetaneuse",
+  "code": "93079",
+  "population": 12530,
+  "codesPostaux": [
+   "93430"
+  ],
+  "lat": 48.9574,
+  "lon": 2.3441
+ },
+ "94001": {
+  "nom": "Ablon-sur-Seine",
+  "code": "94001",
+  "population": 5988,
+  "codesPostaux": [
+   "94480"
+  ],
+  "lat": 48.7236,
+  "lon": 2.4229
+ },
+ "94002": {
+  "nom": "Alfortville",
+  "code": "94002",
+  "population": 45531,
+  "codesPostaux": [
+   "94140"
+  ],
+  "lat": 48.7963,
+  "lon": 2.4214
+ },
+ "94003": {
+  "nom": "Arcueil",
+  "code": "94003",
+  "population": 22200,
+  "codesPostaux": [
+   "94110"
+  ],
+  "lat": 48.8053,
+  "lon": 2.3328
+ },
+ "94004": {
+  "nom": "Boissy-Saint-Léger",
+  "code": "94004",
+  "population": 17325,
+  "codesPostaux": [
+   "94470"
+  ],
+  "lat": 48.7453,
+  "lon": 2.5251
+ },
+ "94011": {
+  "nom": "Bonneuil-sur-Marne",
+  "code": "94011",
+  "population": 18270,
+  "codesPostaux": [
+   "94380"
+  ],
+  "lat": 48.7721,
+  "lon": 2.493
+ },
+ "94015": {
+  "nom": "Bry-sur-Marne",
+  "code": "94015",
+  "population": 18503,
+  "codesPostaux": [
+   "94360"
+  ],
+  "lat": 48.8392,
+  "lon": 2.5224
+ },
+ "94016": {
+  "nom": "Cachan",
+  "code": "94016",
+  "population": 31103,
+  "codesPostaux": [
+   "94230"
+  ],
+  "lat": 48.7914,
+  "lon": 2.3318
+ },
+ "94017": {
+  "nom": "Champigny-sur-Marne",
+  "code": "94017",
+  "population": 78072,
+  "codesPostaux": [
+   "94500"
+  ],
+  "lat": 48.8173,
+  "lon": 2.5206
+ },
+ "94018": {
+  "nom": "Charenton-le-Pont",
+  "code": "94018",
+  "population": 28830,
+  "codesPostaux": [
+   "94220"
+  ],
+  "lat": 48.8229,
+  "lon": 2.405
+ },
+ "94019": {
+  "nom": "Chennevières-sur-Marne",
+  "code": "94019",
+  "population": 18710,
+  "codesPostaux": [
+   "94430"
+  ],
+  "lat": 48.7951,
+  "lon": 2.5443
+ },
+ "94021": {
+  "nom": "Chevilly-Larue",
+  "code": "94021",
+  "population": 19826,
+  "codesPostaux": [
+   "94550"
+  ],
+  "lat": 48.7679,
+  "lon": 2.3507
+ },
+ "94022": {
+  "nom": "Choisy-le-Roi",
+  "code": "94022",
+  "population": 45946,
+  "codesPostaux": [
+   "94600"
+  ],
+  "lat": 48.7635,
+  "lon": 2.4202
+ },
+ "94028": {
+  "nom": "Créteil",
+  "code": "94028",
+  "population": 93397,
+  "codesPostaux": [
+   "94000"
+  ],
+  "lat": 48.7845,
+  "lon": 2.4523
+ },
+ "94033": {
+  "nom": "Fontenay-sous-Bois",
+  "code": "94033",
+  "population": 53757,
+  "codesPostaux": [
+   "94120"
+  ],
+  "lat": 48.8503,
+  "lon": 2.4736
+ },
+ "94034": {
+  "nom": "Fresnes",
+  "code": "94034",
+  "population": 29528,
+  "codesPostaux": [
+   "94260"
+  ],
+  "lat": 48.7572,
+  "lon": 2.3263
+ },
+ "94037": {
+  "nom": "Gentilly",
+  "code": "94037",
+  "population": 19963,
+  "codesPostaux": [
+   "94250"
+  ],
+  "lat": 48.812,
+  "lon": 2.3426
+ },
+ "94038": {
+  "nom": "L'Haÿ-les-Roses",
+  "code": "94038",
+  "population": 31188,
+  "codesPostaux": [
+   "94240"
+  ],
+  "lat": 48.7777,
+  "lon": 2.3416
+ },
+ "94041": {
+  "nom": "Ivry-sur-Seine",
+  "code": "94041",
+  "population": 65064,
+  "codesPostaux": [
+   "94200"
+  ],
+  "lat": 48.8125,
+  "lon": 2.3872
+ },
+ "94042": {
+  "nom": "Joinville-le-Pont",
+  "code": "94042",
+  "population": 20525,
+  "codesPostaux": [
+   "94340"
+  ],
+  "lat": 48.8199,
+  "lon": 2.4685
+ },
+ "94043": {
+  "nom": "Le Kremlin-Bicêtre",
+  "code": "94043",
+  "population": 24110,
+  "codesPostaux": [
+   "94270"
+  ],
+  "lat": 48.8087,
+  "lon": 2.356
+ },
+ "94044": {
+  "nom": "Limeil-Brévannes",
+  "code": "94044",
+  "population": 27406,
+  "codesPostaux": [
+   "94450"
+  ],
+  "lat": 48.7463,
+  "lon": 2.4924
+ },
+ "94046": {
+  "nom": "Maisons-Alfort",
+  "code": "94046",
+  "population": 56799,
+  "codesPostaux": [
+   "94700"
+  ],
+  "lat": 48.8017,
+  "lon": 2.44
+ },
+ "94047": {
+  "nom": "Mandres-les-Roses",
+  "code": "94047",
+  "population": 4922,
+  "codesPostaux": [
+   "94520"
+  ],
+  "lat": 48.7068,
+  "lon": 2.5477
+ },
+ "94048": {
+  "nom": "Marolles-en-Brie",
+  "code": "94048",
+  "population": 4781,
+  "codesPostaux": [
+   "94440"
+  ],
+  "lat": 48.7385,
+  "lon": 2.5539
+ },
+ "94052": {
+  "nom": "Nogent-sur-Marne",
+  "code": "94052",
+  "population": 32455,
+  "codesPostaux": [
+   "94130"
+  ],
+  "lat": 48.837,
+  "lon": 2.4811
+ },
+ "94053": {
+  "nom": "Noiseau",
+  "code": "94053",
+  "population": 4628,
+  "codesPostaux": [
+   "94880"
+  ],
+  "lat": 48.7757,
+  "lon": 2.556
+ },
+ "94054": {
+  "nom": "Orly",
+  "code": "94054",
+  "population": 24658,
+  "codesPostaux": [
+   "94310"
+  ],
+  "lat": 48.7402,
+  "lon": 2.403
+ },
+ "94055": {
+  "nom": "Ormesson-sur-Marne",
+  "code": "94055",
+  "population": 10977,
+  "codesPostaux": [
+   "94490"
+  ],
+  "lat": 48.7873,
+  "lon": 2.5371
+ },
+ "94056": {
+  "nom": "Périgny",
+  "code": "94056",
+  "population": 2724,
+  "codesPostaux": [
+   "94520"
+  ],
+  "lat": 48.6974,
+  "lon": 2.562
+ },
+ "94058": {
+  "nom": "Le Perreux-sur-Marne",
+  "code": "94058",
+  "population": 35260,
+  "codesPostaux": [
+   "94170"
+  ],
+  "lat": 48.8433,
+  "lon": 2.5045
+ },
+ "94059": {
+  "nom": "Le Plessis-Trévise",
+  "code": "94059",
+  "population": 21112,
+  "codesPostaux": [
+   "94420"
+  ],
+  "lat": 48.808,
+  "lon": 2.5763
+ },
+ "94060": {
+  "nom": "La Queue-en-Brie",
+  "code": "94060",
+  "population": 12241,
+  "codesPostaux": [
+   "94510"
+  ],
+  "lat": 48.7769,
+  "lon": 2.5855
+ },
+ "94065": {
+  "nom": "Rungis",
+  "code": "94065",
+  "population": 5611,
+  "codesPostaux": [
+   "94150"
+  ],
+  "lat": 48.7493,
+  "lon": 2.3499
+ },
+ "94067": {
+  "nom": "Saint-Mandé",
+  "code": "94067",
+  "population": 21071,
+  "codesPostaux": [
+   "94160"
+  ],
+  "lat": 48.8414,
+  "lon": 2.4195
+ },
+ "94068": {
+  "nom": "Saint-Maur-des-Fossés",
+  "code": "94068",
+  "population": 76572,
+  "codesPostaux": [
+   "94100",
+   "94210"
+  ],
+  "lat": 48.7999,
+  "lon": 2.4921
+ },
+ "94069": {
+  "nom": "Saint-Maurice",
+  "code": "94069",
+  "population": 14506,
+  "codesPostaux": [
+   "94410"
+  ],
+  "lat": 48.8179,
+  "lon": 2.4423
+ },
+ "94070": {
+  "nom": "Santeny",
+  "code": "94070",
+  "population": 3913,
+  "codesPostaux": [
+   "94440"
+  ],
+  "lat": 48.7362,
+  "lon": 2.5771
+ },
+ "94071": {
+  "nom": "Sucy-en-Brie",
+  "code": "94071",
+  "population": 27764,
+  "codesPostaux": [
+   "94370"
+  ],
+  "lat": 48.7688,
+  "lon": 2.5374
+ },
+ "94073": {
+  "nom": "Thiais",
+  "code": "94073",
+  "population": 32918,
+  "codesPostaux": [
+   "94320"
+  ],
+  "lat": 48.7605,
+  "lon": 2.3869
+ },
+ "94074": {
+  "nom": "Valenton",
+  "code": "94074",
+  "population": 14406,
+  "codesPostaux": [
+   "94460"
+  ],
+  "lat": 48.7497,
+  "lon": 2.46
+ },
+ "94075": {
+  "nom": "Villecresnes",
+  "code": "94075",
+  "population": 11647,
+  "codesPostaux": [
+   "94440"
+  ],
+  "lat": 48.7221,
+  "lon": 2.5328
+ },
+ "94076": {
+  "nom": "Villejuif",
+  "code": "94076",
+  "population": 60183,
+  "codesPostaux": [
+   "94800"
+  ],
+  "lat": 48.7934,
+  "lon": 2.3603
+ },
+ "94077": {
+  "nom": "Villeneuve-le-Roi",
+  "code": "94077",
+  "population": 21000,
+  "codesPostaux": [
+   "94290"
+  ],
+  "lat": 48.732,
+  "lon": 2.4076
+ },
+ "94078": {
+  "nom": "Villeneuve-Saint-Georges",
+  "code": "94078",
+  "population": 36221,
+  "codesPostaux": [
+   "94190"
+  ],
+  "lat": 48.7389,
+  "lon": 2.4493
+ },
+ "94079": {
+  "nom": "Villiers-sur-Marne",
+  "code": "94079",
+  "population": 33162,
+  "codesPostaux": [
+   "94350"
+  ],
+  "lat": 48.8278,
+  "lon": 2.5482
+ },
+ "94080": {
+  "nom": "Vincennes",
+  "code": "94080",
+  "population": 48193,
+  "codesPostaux": [
+   "94300"
+  ],
+  "lat": 48.8471,
+  "lon": 2.4383
+ },
+ "94081": {
+  "nom": "Vitry-sur-Seine",
+  "code": "94081",
+  "population": 93963,
+  "codesPostaux": [
+   "94400"
+  ],
+  "lat": 48.7893,
+  "lon": 2.3951
+ }
+}
