@@ -82,7 +82,11 @@ try {
   await page.locator('[data-cycles]').first().press('Tab');
   const revised = await page.locator('#comparison-rows article').innerText();
   assert.notEqual(old, revised, 'Changes to assumed activity must alter cashflows');
+  await page.fill('[data-rent]', '2500');
+  await page.locator('[data-rent]').press('Tab');
   await page.click('[data-sim]');
+  await page.locator('#simuler').waitFor({ state: 'visible' });
+  assert.equal(await page.inputValue('#f-rent'), '2500');
   assert.equal(await page.inputValue('#f-cycles'), '55');
   await page.fill('#f-debt-share', '125');
   assert.ok(await page.isDisabled('#f-export'));
@@ -108,7 +112,9 @@ try {
   await page.locator('#print-comparison').click();
   await page.click('[data-nav=explorer]');
   assert.equal(await page.evaluate(() => window.__printCalled), true, 'Browser print dialog must be invoked');
+  await page.locator('#explorer').waitFor({ state: 'visible' });
   await page.setViewportSize({ width: 390, height: 844 });
+  assert.ok((await page.locator('#map').boundingBox()).y < 200);
   await page.waitForTimeout(600);
   assert.ok(await page.locator('#map').isVisible(), 'Map should be visible on mobile');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

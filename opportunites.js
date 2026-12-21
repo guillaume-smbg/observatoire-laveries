@@ -1031,7 +1031,7 @@ function route() {
     if (selected) center(selected);
     else if (!mob.matches && !$('panel').hidden) drawAreas();
   }
-  if (key === 'comparer') compare();
+  if (key === 'comparer' && loaded) compare();
   if (key === 'donnees') window.updateCommune?.();
   if (key === 'simuler') simulate(inspectId);
   window.scrollTo(0, 0);
@@ -1186,7 +1186,7 @@ document.addEventListener('click', (e) => {
     rank();
   }
   if (d.sim) {
-    inspectId = d.sim;
+    simulate(d.sim);
     location.hash = 'simuler';
   }
   if (d.return) {
