@@ -1,17 +1,13 @@
 {
-  "generated_at": "2026-12-22T11:25:41.032302+00:00",
+  "generated_at": "2026-12-29T12:21:07.857988+00:00",
   "source_url": "https://download.geofabrik.de/europe/france/ile-de-france-latest.osm.pbf",
   "method": "Fresh full Île-de-France Geofabrik PBF extraction (no old items reused)",
   "previous_snapshot_count": 930,
   "current_snapshot_count": 930,
-  "added_count": 1,
-  "removed_count": 1,
-  "new_ids": [
-    "node/14464204763"
-  ],
-  "removed_ids": [
-    "node/13128755615"
-  ],
+  "added_count": 0,
+  "removed_count": 0,
+  "new_ids": [],
+  "removed_ids": [],
   "possible_duplicate_pairs": 2,
   "possible_duplicate_examples": [
     [
