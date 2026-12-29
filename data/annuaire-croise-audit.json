@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:49:37.618962+00:00",
+  "generated_at": "2026-12-29T12:23:59.543702+00:00",
   "source_counts": {
     "osm": 930,
     "ouvert": 1158,
@@ -34,27 +34,27 @@
       "osm": 123,
       "ouvert": 184,
       "baug": 204,
-      "distinct_candidates": 318,
+      "distinct_candidates": 319,
       "geolocated": 257,
-      "unlocated": 61
+      "unlocated": 62
     }
   },
   "match_stats": {
     "ouvert_linked": 706,
     "ouvert_new_geo": 452,
-    "baug_linked": 478,
-    "baug_new_unlocated": 181,
+    "baug_linked": 477,
+    "baug_new_unlocated": 182,
     "baug_new_geo": 96
   },
   "composition": {
     "osm": 301,
-    "osm+ouvert": 412,
-    "baug+osm+ouvert": 217,
+    "osm+ouvert": 413,
+    "baug+osm+ouvert": 216,
     "ouvert": 227,
     "baug+ouvert": 225,
-    "baug": 277
+    "baug": 278
   },
-  "total_candidates": 1659,
+  "total_candidates": 1660,
   "located_candidates": 1478,
   "annuaire_claimed_by_department": {
     "baug": {
