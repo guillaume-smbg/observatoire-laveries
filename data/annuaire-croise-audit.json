@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T12:23:59.543702+00:00",
+  "generated_at": "2026-12-31T12:34:57.233391+00:00",
   "source_counts": {
     "osm": 930,
-    "ouvert": 1158,
+    "ouvert": 1163,
     "baug": 755
   },
   "coverage": {
     "75": {
       "osm": 525,
-      "ouvert": 523,
+      "ouvert": 525,
       "baug": 100,
       "distinct_candidates": 695,
       "geolocated": 686,
@@ -16,15 +16,15 @@
     },
     "92": {
       "osm": 162,
-      "ouvert": 158,
+      "ouvert": 160,
       "baug": 180,
-      "distinct_candidates": 289,
-      "geolocated": 246,
+      "distinct_candidates": 291,
+      "geolocated": 248,
       "unlocated": 43
     },
     "93": {
       "osm": 120,
-      "ouvert": 216,
+      "ouvert": 217,
       "baug": 235,
       "distinct_candidates": 357,
       "geolocated": 289,
@@ -40,22 +40,22 @@
     }
   },
   "match_stats": {
-    "ouvert_linked": 706,
-    "ouvert_new_geo": 452,
-    "baug_linked": 477,
+    "ouvert_linked": 708,
+    "ouvert_new_geo": 455,
+    "baug_linked": 478,
     "baug_new_unlocated": 182,
-    "baug_new_geo": 96
+    "baug_new_geo": 95
   },
   "composition": {
-    "osm": 301,
-    "osm+ouvert": 413,
+    "osm": 299,
+    "osm+ouvert": 415,
     "baug+osm+ouvert": 216,
-    "ouvert": 227,
-    "baug+ouvert": 225,
-    "baug": 278
+    "ouvert": 229,
+    "baug+ouvert": 226,
+    "baug": 277
   },
-  "total_candidates": 1660,
-  "located_candidates": 1478,
+  "total_candidates": 1662,
+  "located_candidates": 1480,
   "annuaire_claimed_by_department": {
     "baug": {
       "75": 578,
@@ -64,9 +64,9 @@
       "94": 226
     },
     "ouvert": {
-      "75": 559,
+      "75": 560,
       "92": 171,
-      "93": 223,
+      "93": 224,
       "94": 205
     }
   },
@@ -78,9 +78,9 @@
       "92": 162
     },
     "ouvert": {
-      "75": 559,
-      "92": 171,
-      "93": 223,
+      "75": 561,
+      "92": 173,
+      "93": 224,
       "94": 205
     },
     "baug": {
@@ -98,8 +98,8 @@
       "94": 4
     },
     "ouvert": {
-      "75": 0,
-      "92": 0,
+      "75": -1,
+      "92": -2,
       "93": 0,
       "94": 0
     }
