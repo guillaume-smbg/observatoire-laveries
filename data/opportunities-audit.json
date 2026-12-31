@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:35:26.884973+00:00",
+  "generated_at": "2026-12-31T12:36:30.654396+00:00",
   "count_iris": 2686,
   "scorable": 2578,
   "unscorable": 108,
@@ -9,7 +9,7 @@
   "max_osm_points_500m": 20,
   "max_directory_candidates_500m": 28,
   "directory_candidates_total": 1662,
-  "directory_candidates_geolocated": 1480,
+  "directory_candidates_geolocated": 1548,
   "directory_age": "2026-12-31T12:34:57.233391+00:00",
   "osm_date": "2026-12-29T12:21:07.858589+00:00",
   "insee_date": "2026-12-28T13:39:26.812504+00:00",
