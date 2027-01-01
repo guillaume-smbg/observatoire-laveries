@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:34:57.233391+00:00",
+  "generated_at": "2027-01-01T14:55:11.516098+00:00",
   "source_counts": {
     "osm": 930,
     "ouvert": 1163,
@@ -64,8 +64,8 @@
       "94": 226
     },
     "ouvert": {
-      "75": 560,
-      "92": 171,
+      "75": 561,
+      "92": 173,
       "93": 224,
       "94": 205
     }
@@ -98,13 +98,17 @@
       "94": 4
     },
     "ouvert": {
-      "75": -1,
-      "92": -2,
+      "75": 0,
+      "92": 0,
       "93": 0,
       "94": 0
     }
   },
   "failed_pages": [
+    {
+      "page": "https://baug.fr/ville/ville-d-avray/",
+      "reason": "404 Client Error: Not Found for url: https://baug.fr/ville/ville-d-avray/"
+    },
     {
       "page": "https://baug.fr/ville/l-hay-les-roses/",
       "reason": "404 Client Error: Not Found for url: https://baug.fr/ville/l-hay-les-roses/"
@@ -115,8 +119,8 @@
     }
   ],
   "pages_examined": {
-    "baug": 115,
-    "ouvert": 135
+    "baug": 116,
+    "ouvert": 136
   },
   "caveat": "Derived distinct candidate records are NOT verified distinct active self-service laundries. Matching and coordinate clues must be checked."
 }
